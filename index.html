@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>БИЗНЕС.РЕБУТ // Хаб кейсов и IT-Маркет ($100K)</title>
+  <title>БИЗНЕС.РЕБУТ // Командный симулятор и IT-Маркет ($100K)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700;800&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
 
@@ -17,8 +17,8 @@
   <!-- Kinetic Marquee Ticker -->
   <div class="marquee-bar">
     <div class="marquee-track">
-      БИЗНЕС.РЕБУТ ⚡ NO-CODE МИНИ-ХАКАТОН ⚡ БЮДЖЕТ КОМАНДЫ $100K ⚡ 6 КОМПАНИЙ В КРИЗИСЕ ⚡ 0% КОДА — 100% ЭКОНОМИКИ И ПСИХОЛОГИИ ⚡ СПАСИ БИЗНЕС ЗА 60 МИНУТ ⚡&nbsp;&nbsp;&nbsp;
-      БИЗНЕС.РЕБУТ ⚡ NO-CODE МИНИ-ХАКАТОН ⚡ БЮДЖЕТ КОМАНДЫ $100K ⚡ 6 КОМПАНИЙ В КРИЗИСЕ ⚡ 0% КОДА — 100% ЭКОНОМИКИ И ПСИХОЛОГИИ ⚡ СПАСИ БИЗНЕС ЗА 60 МИНУТ ⚡&nbsp;&nbsp;&nbsp;
+      БИЗНЕС.РЕБУТ ⚡ LIVE-СИМУЛЯТОР КОМАНД ⚡ ИНВЕСТ-БЮДЖЕТ $100K ⚡ ОПЕРАЦИОННАЯ КАССА 1 000 000 ₽ ⚡ ОТБЕЙ ВНЕЗАПНЫЙ ФОРС-МАЖОР ИЛИ ПЕРЕСОБИРАЙ СТЕК ЗАНОВО ⚡&nbsp;&nbsp;&nbsp;
+      БИЗНЕС.РЕБУТ ⚡ LIVE-СИМУЛЯТОР КОМАНД ⚡ ИНВЕСТ-БЮДЖЕТ $100K ⚡ ОПЕРАЦИОННАЯ КАССА 1 000 000 ₽ ⚡ ОТБЕЙ ВНЕЗАПНЫЙ ФОРС-МАЖОР ИЛИ ПЕРЕСОБИРАЙ СТЕК ЗАНОВО ⚡&nbsp;&nbsp;&nbsp;
     </div>
   </div>
 
@@ -27,71 +27,78 @@
     <div class="header-inner">
       <a href="#" class="logo-lockup">
         <span class="logo-mark">БИ // РЕБУТ</span>
-        <span class="logo-text">CASE HUB</span>
+        <span class="logo-text">LIVE HUB</span>
       </a>
       <nav class="header-nav">
-        <a href="#guide" class="brutal-btn">🗺 Правила и роли</a>
+        <a href="#guide" class="brutal-btn">🗺 Правила</a>
         <a href="#cases" class="brutal-btn">📂 Кейсы</a>
         <a href="#market" class="brutal-btn">🛒 Маркет</a>
+        <button class="brutal-btn" onclick="openTeamLobbyModal()" id="headerTeamBtn">👥 Команда</button>
         <button class="brutal-btn" onclick="openQRModal()" title="Показать QR-код на экран">📲 QR</button>
+        <button class="brutal-btn ink" onclick="openRootModal()" title="Закрытый пульт преподавателя">👑 Root</button>
         <button class="brutal-btn lime" onclick="openStackModal()" id="headerStackBtn">⚡ Стек ($0K)</button>
       </nav>
     </div>
     <!-- Mobile Quick Jump Bar -->
     <nav class="mobile-quick-nav" aria-label="Быстрая навигация">
-      <a href="#guide" class="quick-nav-pill">🗺 Как играть</a>
-      <a href="#rolesBlock" class="quick-nav-pill">🦸 4 Роли</a>
+      <a href="#teamHubSection" class="quick-nav-pill accent">👥 Штаб команды</a>
+      <a href="#guide" class="quick-nav-pill">🗺 Правила и роли</a>
       <a href="#cases" class="quick-nav-pill">📂 Кейсы (6)</a>
       <a href="#dossierSection" class="quick-nav-pill">🔎 Досье</a>
-      <a href="#market" class="quick-nav-pill accent">🛒 Маркет $100K</a>
+      <a href="#market" class="quick-nav-pill">🛒 Маркет $100K</a>
     </nav>
   </header>
 
   <main class="container">
 
+    <!-- LIVE MULTIPLAYER TEAM COMMAND HUB -->
+    <section id="teamHubSection" class="team-hub-section" style="scroll-margin-top: 90px;">
+      <div class="team-hub-card" id="teamHubShell"></div>
+    </section>
+
     <!-- HERO POSTER -->
     <section class="hero-poster">
       <div class="hero-grid">
         <div>
-          <span class="poster-kicker">⚡ ХАБ УЧАСТНИКА • 0% КОДА • БИЗНЕС-ИНФОРМАТИКА</span>
+          <span class="poster-kicker">⚡ МУЛЬТИПЛЕЕРНЫЙ ХАБ • 0% КОДА • БИЗНЕС-ИНФОРМАТИКА</span>
           <h1 class="hero-title">
-            РАСКОПАЙ БОЛЬ.<br>
+            ОБЪЕДИНИСЬ В ШТАБ.<br>
             СОБЕРИ <span class="highlight-box">IT-СИСТЕМУ</span>.<br>
-            СПАСИ БИЗНЕС.
+            ВЫДЕРЖИ КРИЗИС.
           </h1>
           <p class="hero-lead">
-            Перед вами реальные досье 6 компаний на грани провала. Изучите, где у них сгорают деньги и почему страдают живые люди, а затем закупите связку технологий строго на <strong>$100K</strong>.
+            Войдите в комнату своей команды: все решения синхронизируются вживую! Соберите технологии на <strong>$100K</strong> — в любой момент по вашему бизнесу ударит <strong>форс-мажор</strong>, сжигающий кассу <strong>1 000 000 ₽</strong>. Не выстояли — пересобирайте стек заново до победы!
           </p>
           <div class="hero-badges">
-            <span class="sticker-pill">💸 Юнит-экономика</span>
-            <span class="sticker-pill">🧠 Психология и UX</span>
-            <span class="sticker-pill">⚙️ Процессы AS-IS</span>
-            <span class="sticker-pill">🛒 Лимит $100K</span>
+            <span class="sticker-pill">👥 Живая синхронизация</span>
+            <span class="sticker-pill">🛒 Стек на $100K</span>
+            <span class="sticker-pill">🚨 Внезапный форс-мажор</span>
+            <span class="sticker-pill">↺ Рестарт до победного</span>
           </div>
           <div class="hero-cta-row">
-            <a href="#guide" class="brutal-btn">🗺 Как играть и роли (30 сек) ↓</a>
-            <a href="#cases" class="brutal-btn lime">📂 Перейти к выбору кейса →</a>
+            <button class="brutal-btn lime" onclick="openTeamLobbyModal()">👥 Создать / Войти в команду</button>
+            <a href="#guide" class="brutal-btn">🗺 Правила и роли (30 сек) ↓</a>
           </div>
         </div>
 
         <div class="hero-mission-card">
-          <h3>🎯 КУДА НАЖИМАТЬ НА САЙТЕ</h3>
+          <h3>🎯 КАК ИГРАТЬ НА ПАРЕ</h3>
           <ul class="mission-steps">
             <li>
               <span class="step-num">01</span>
-              <div><strong>Нажмите на свою роль</strong> в блоке ролей ниже — сайт подсветит ваши зоны в досье.</div>
+              <div><strong>Создайте команду</strong> вверху экрана (или войдите по <strong>4 цифрам кода</strong>) и выберите свою роль.</div>
             </li>
             <li>
               <span class="step-num">02</span>
-              <div><strong>Откройте свой бизнес</strong> из 6 карточек и нажмите <span class="inline-ui-tag">📌 ВЫБРАТЬ ЭТОТ КЕЙС</span>.</div>
+              <div><strong>Закрепите кейс</strong> компании, изучите деньги, чаты и ловушку, затем закупите стек до <strong>$100K</strong>.</div>
             </li>
             <li>
               <span class="step-num">03</span>
-              <div><strong>Раскопайте 3 зоны досье:</strong> деньги, чаты людей и точку разрыва процесса + ловушку.</div>
+              <div><strong>Отразите форс-мажор!</strong> Когда касса начнёт таять — выберите верный ход. Провалились? Пересоберите стек в Маркете заново!</div>
             </li>
             <li>
               <span class="step-num">04</span>
-              <div><strong>Соберите стек до $100K</strong> в Маркете и проверьте сборку кнопкой <span class="inline-ui-tag">⚡ НАШ СТЕК</span>.</div>
+              <div><strong>Финал у доски:</strong> объясните, <em>что</em> случилось, <em>как</em> спасли бизнес и <em>почему</em> это сработало!</div>
             </li>
           </ul>
         </div>
@@ -100,13 +107,13 @@
 
     <!-- LIVE INTERACTIVE 4-STEP PLAYER TRACKER -->
     <nav class="player-stepper" aria-label="Маршрут игрока">
-      <a href="#rolesBlock" class="stepper-card" id="stepCard1">
+      <a href="#teamHubSection" class="stepper-card" id="stepCard1" onclick="if(!teamCode){event.preventDefault();openTeamLobbyModal();}">
         <div class="stepper-top">
           <span class="stepper-num">ШАГ 01</span>
-          <span class="stepper-status" id="stepStatus1">ОЖИДАЕТ</span>
+          <span class="stepper-status" id="stepStatus1">ОФЛАЙН</span>
         </div>
-        <div class="stepper-title">Роль в команде</div>
-        <div class="stepper-sub" id="stepSub1">Выберите свою суперсилу из 4 ролей ↓</div>
+        <div class="stepper-title">Команда и Роль</div>
+        <div class="stepper-sub" id="stepSub1">Нажмите, чтобы войти в штаб команды</div>
       </a>
 
       <a href="#cases" class="stepper-card" id="stepCard2">
@@ -114,26 +121,26 @@
           <span class="stepper-num">ШАГ 02</span>
           <span class="stepper-status" id="stepStatus2">ОЖИДАЕТ</span>
         </div>
-        <div class="stepper-title">Кейс компании</div>
+        <div class="stepper-title">Кейс и Досье</div>
         <div class="stepper-sub" id="stepSub2">Откройте карточку и нажмите «📌 Выбрать»</div>
       </a>
 
-      <a href="#dossierSection" class="stepper-card" id="stepCard3">
+      <a href="#market" class="stepper-card" id="stepCard3">
         <div class="stepper-top">
           <span class="stepper-num">ШАГ 03</span>
-          <span class="stepper-status" id="stepStatus3">РАЗБОР</span>
+          <span class="stepper-status" id="stepStatus3">$0K / $100K</span>
         </div>
-        <div class="stepper-title">Диагноз по досье</div>
-        <div class="stepper-sub" id="stepSub3">Рентген денег + чаты людей + ловушка</div>
+        <div class="stepper-title">IT-Маркет ($100K)</div>
+        <div class="stepper-sub" id="stepSub3">Соберите общую корзину инструментов</div>
       </a>
 
-      <a href="#market" class="stepper-card" id="stepCard4">
+      <a href="#teamHubSection" class="stepper-card" id="stepCard4" onclick="handleStep4Click(event)">
         <div class="stepper-top">
           <span class="stepper-num">ШАГ 04</span>
-          <span class="stepper-status" id="stepStatus4">$0K / $100K</span>
+          <span class="stepper-status" id="stepStatus4">КАССА 1М ₽</span>
         </div>
-        <div class="stepper-title">Сборка IT-стека</div>
-        <div class="stepper-sub" id="stepSub4">Купите 3–5 инструментов в связку</div>
+        <div class="stepper-title">Форс-мажор и Питч</div>
+        <div class="stepper-sub" id="stepSub4">Запустите систему и выдержите удар!</div>
       </a>
     </nav>
 
@@ -141,7 +148,7 @@
     <section id="guide" class="onboarding-section">
       <div class="section-head">
         <div>
-          <span class="poster-kicker" style="margin-bottom:8px; background:var(--cobalt); color:#fff;">🗺 ОНБОРДИНГ УЧАСТНИКА • ПРАВИЛА ПАРЫ</span>
+          <span class="poster-kicker" style="margin-bottom:8px; background:var(--cobalt); color:#fff;">🗺 ОНБОРДИНГ УЧАСТНИКА • ПРАВИЛА СИМУЛЯТОРА</span>
           <h2 class="section-title">Как устроена игра и кто за что отвечает</h2>
         </div>
         <button class="brutal-btn" id="toggleGuideBtn" onclick="toggleOnboarding()">Свернуть правила ▲</button>
@@ -152,68 +159,68 @@
 
           <!-- 4 ROUNDS TIMELINE -->
           <div class="onboarding-block-head">
-            <h3 class="onboarding-subhead">⏱ Маршрут мини-хакатона: 4 этапа игры</h3>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--ink-soft);">ТАЙМЕРЫ И СОБЫТИЯ — НА ЭКРАНЕ ВЕДУЩЕГО</span>
+            <h3 class="onboarding-subhead">⏱ Цикл игры: от сборки до победы над кризисом</h3>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--ink-soft);">ВСЕ ИЗМЕНЕНИЯ ВИДНЫ ВСЕЙ КОМАНДЕ ВЖИВУЮ</span>
           </div>
 
           <div class="rounds-grid">
             <article class="round-card">
               <div>
                 <div class="round-top">
-                  <span class="round-tag" style="background:var(--violet);">ЭТАП 01 • СТАРТ</span>
-                  <span class="round-time">5 МИН</span>
+                  <span class="round-tag" style="background:var(--violet);">ЭТАП 01 • ШТАБ</span>
+                  <span class="round-time">КОД КОМНАТЫ</span>
                 </div>
-                <h4>Сбор штаба и выбор кейса</h4>
-                <p>Объединяемся в команды по 4–6 человек, придумываем дерзкое название агентства, распределяем 4 роли и получаем бизнес в кризисе.</p>
+                <h4>Объединение в команду</h4>
+                <p>Один участник создаёт комнату и диктует остальным <b>4 цифры кода</b>. Распределите 4 роли и закрепите один из 6 бизнесов за вашей командой.</p>
               </div>
               <div class="round-action-tip">
                 <strong>👉 Что жать на сайте:</strong>
-                Кликните свою карточку роли ниже и закрепите ваш бизнес кнопкой <b>«📌 Выбрать этот кейс»</b>.
+                Кнопка <b>«👥 Команда»</b> вверху → выберите свою карточку роли → <b>«📌 Выбрать этот кейс»</b>.
               </div>
             </article>
 
             <article class="round-card">
               <div>
                 <div class="round-top">
-                  <span class="round-tag" style="background:var(--lime);">РАУНД 1 • ЯДРО</span>
-                  <span class="round-time">20 МИН</span>
+                  <span class="round-tag" style="background:var(--lime);">ЭТАП 02 • МАРКЕТ</span>
+                  <span class="round-time">БЮДЖЕТ $100K</span>
                 </div>
-                <h4>Диагноз и закупка на $100K</h4>
-                <p>Находим корень проблемы в деньгах и психологии людей. Закупаем 3–5 инструментов так, чтобы они работали в единой цепочке <b>А ➔ Б ➔ В</b>.</p>
+                <h4>Диагноз и сборка IT-стека</h4>
+                <p>Изучите утечки денег и жалобы людей в досье. Соберите общую корзину инструментов до <b>$100K</b>, которые закроют корень проблемы без ручного хаоса.</p>
               </div>
               <div class="round-action-tip">
                 <strong>👉 Что жать на сайте:</strong>
-                Изучите <b>🔎 Досье</b> компании и наберите корзину в <b>🛒 IT-Маркете</b> строго в пределах <b>$100K</b>.
+                Добавляйте лоты в <b>🛒 IT-Маркете</b> и нажмите <b>«🚀 Запустить IT-систему»</b> в штабе.
               </div>
             </article>
 
             <article class="round-card">
               <div>
                 <div class="round-top">
-                  <span class="round-tag" style="background:var(--pink); color:#fff;">РАУНД 2 • ШОК</span>
-                  <span class="round-time">12 МИН</span>
+                  <span class="round-tag" style="background:var(--pink); color:#fff;">ЭТАП 03 • КРИЗИС</span>
+                  <span class="round-time">-₽ / СЕКУНДУ!</span>
                 </div>
-                <h4>«Чёрный лебедь» (Форс-мажор)</h4>
-                <p>Внимание на проектор! Ведущий запускает рулетку внезапного кризиса — команде нужно на ходу проверить устойчивость решения и адаптировать план.</p>
+                <h4>Внезапный форс-мажор (до победного!)</h4>
+                <p>В случайный момент по бизнесу бьёт кризис — касса <b>1 000 000 ₽</b> начинает таять! Если ваш стек слаб или ход неверен — <b>начинаете заново</b> и меняете инструменты в Маркете, пока не победите!</p>
               </div>
               <div class="round-action-tip">
                 <strong>👉 Что жать на сайте:</strong>
-                Откройте <b>«⚡ Наш стек»</b> — проверьте диагностику архитектуры и при необходимости пересоберите корзину.
+                Выберите верный ход на экране тревоги; при крахе жмите <b>«↺ Начать заново и пересобрать стек»</b>.
               </div>
             </article>
 
             <article class="round-card">
               <div>
                 <div class="round-top">
-                  <span class="round-tag" style="background:var(--amber);">ФИНАЛ • ЗАЩИТА</span>
-                  <span class="round-time">2 МИН + 1 МИН</span>
+                  <span class="round-tag" style="background:var(--amber);">ФИНАЛ • ВЫСТУПЛЕНИЕ</span>
+                  <span class="round-time">ЗАЩИТА У ДОСКИ</span>
                 </div>
-                <h4>Битва питчей (до 20 баллов)</h4>
-                <p>Яркая защита проекта у экрана за 2 минуты + 1 каверзный вопрос из зала. Оцениваются: <b>Экономика (5) + Люди (5) + IT-связка (5) + Кризис (5)</b>.</p>
+                <h4>Разбор полётов спикером</h4>
+                <p>Один участник от команды выходит и объясняет: <b>что и почему стряслось</b>, <b>как вы это решили</b> и <b>почему сработало</b> (у ведущего есть закрытый эталонный разбор!).</p>
               </div>
               <div class="round-action-tip">
                 <strong>👉 Что жать на сайте:</strong>
-                В окне <b>«⚡ Наш стек»</b> скопируйте готовую шпаргалку решения для выступления спикера.
+                После победы откроется <b>Карточка спикера</b> со всеми цифрами вашей команды для защиты.
               </div>
             </article>
           </div>
@@ -222,40 +229,40 @@
           <div id="rolesBlock" class="roles-divider" style="scroll-margin-top: 90px;">
             <div class="onboarding-block-head">
               <h3 class="onboarding-subhead">🦸 4 роли в команде: выберите свою суперсилу</h3>
-              <span style="font-size:13px; font-weight:700; color:var(--ink-soft);">Нажмите на свою карточку — сайт подсветит ваши блоки в досье ↓</span>
+              <span style="font-size:13px; font-weight:700; color:var(--ink-soft);">Нажмите на свою карточку — тиммейты увидят вашу роль, а сайт подсветит ваши блоки ↓</span>
             </div>
 
             <div class="roles-grid" id="rolesGrid"></div>
           </div>
 
-          <!-- 2-MINUTE PITCH FORMULA STRIP -->
+          <!-- SPEAKER DEBATE / PITCH FORMULA STRIP -->
           <div class="pitch-strip">
             <div class="pitch-strip-head">
               <div style="font-family:'Unbounded',sans-serif; font-size:15px; font-weight:800;">
-                🎤 Формула идеального 2-минутного питча (синхронно с печатным бланком команды)
+                🎤 Что обязан рассказать спикер команды после победы над кризисом
               </div>
-              <span class="inline-ui-tag">МАКСИМУМ ЖЮРИ: 20 БАЛЛОВ</span>
+              <span class="inline-ui-tag">БЕЗ ПОНИМАНИЯ «ПОЧЕМУ» НЕ ЗАСЧИТАЮТ!</span>
             </div>
             <div class="pitch-frames-grid">
               <div class="pitch-frame">
-                <span class="pitch-frame-time">КАДР 1 • 25 СЕК</span>
-                <h5>Диагноз бизнеса</h5>
-                <p>Где главная финансовая дыра компании и почему страдают клиенты или сотрудники?</p>
+                <span class="pitch-frame-time">ПУНКТ 1 • ПРИЧИНА</span>
+                <h5>Что и почему случилось?</h5>
+                <p>Какой форс-мажор ударил по компании и из-за какой дыры у бизнеса сгорали деньги?</p>
               </div>
               <div class="pitch-frame">
-                <span class="pitch-frame-time">КАДР 2 • 45 СЕК</span>
-                <h5>IT-Связка на $100K</h5>
-                <p>Что именно купили в Маркете и как инструменты передают данные друг другу (А ➔ Б ➔ В).</p>
+                <span class="pitch-frame-time">ПУНКТ 2 • СТЕК $100K</span>
+                <h5>Как вы это решили?</h5>
+                <p>Какие инструменты купили в Маркете (и что пришлось поменять после неудачных попыток)?</p>
               </div>
               <div class="pitch-frame">
-                <span class="pitch-frame-time">КАДР 3 • 25 СЕК</span>
-                <h5>Ответ Чёрному лебедю</h5>
-                <p>Какой форс-мажор выпал в Раунде 2 и за счёт чего ваша система выдержала удар?</p>
+                <span class="pitch-frame-time">ПУНКТ 3 • МЕХАНИКА</span>
+                <h5>Почему это сработало?</h5>
+                <p>Докажите логику на стыке экономики, психологии людей и потока данных (А ➔ Б ➔ В).</p>
               </div>
               <div class="pitch-frame">
-                <span class="pitch-frame-time">КАДР 4 • 25 СЕК</span>
-                <h5>Деньги и Люди (Итог)</h5>
-                <p>За счёт чего окупится проект и почему люди реально будут им пользоваться без бунта?</p>
+                <span class="pitch-frame-time">ПУНКТ 4 • ВОПРОС ROOT</span>
+                <h5>Проверка ведущего</h5>
+                <p>Будьте готовы к контрольному вопросу из закрытой базы ведущего на понимание сути кейса!</p>
               </div>
             </div>
           </div>
@@ -284,7 +291,7 @@
           <span class="poster-kicker" style="margin-bottom:6px; background:var(--pink); color:#fff;">🔎 ШАГ 2 • СЕКРЕТНОЕ ДОСЬЕ И РАЗБОР ПРОБЛЕМ</span>
           <h2 class="section-title">Глубокий рентген компании</h2>
         </div>
-        <div style="font-size:13.5px; font-weight:700; color:var(--ink-soft);">Переключайте вкладки или нажмите «📌 Выбрать этот кейс» в шапке досье</div>
+        <div style="font-size:13.5px; font-weight:700; color:var(--ink-soft);">Нажмите «📌 Выбрать этот кейс» в шапке досье — выбор синхронизируется у всей команды</div>
       </div>
 
       <!-- Quick Switcher Tabs -->
@@ -298,17 +305,20 @@
     <section id="market" class="market-section">
       <div class="section-head">
         <div>
-          <span class="poster-kicker" style="margin-bottom:8px; background:var(--lime); color:var(--ink); border:2px solid var(--ink);">🛒 ШАГ 3 • КОНСТРУКТОР РЕШЕНИЯ (ЛИМИТ $100K)</span>
+          <span class="poster-kicker" style="margin-bottom:8px; background:var(--lime); color:var(--ink); border:2px solid var(--ink);">🛒 ШАГ 3 • ОБЩАЯ КОРЗИНА КОМАНДЫ (ЛИМИТ $100K)</span>
           <h2 class="section-title">IT-Маркет: закупка на $100K</h2>
         </div>
         <button class="brutal-btn" onclick="clearCart()">↺ Очистить корзину</button>
       </div>
 
+      <!-- Dynamic Lock / Rebuild Notice during Crisis or Failed state -->
+      <div id="marketLockNotice"></div>
+
       <!-- Live Budget HUD -->
       <div class="budget-hud">
         <div>
           <div style="font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--lime); font-weight:800;" id="hudPinnedCase">КЕЙС: БОДРЫЙ ЕНОТ</div>
-          <div style="font-family:'Unbounded',sans-serif; font-size:20px; font-weight:900; margin-top:2px;">Бюджет вашей команды</div>
+          <div style="font-family:'Unbounded',sans-serif; font-size:20px; font-weight:900; margin-top:2px;">Инвест-бюджет команды</div>
         </div>
         <div class="budget-meter-wrap">
           <div class="budget-numbers">
@@ -319,7 +329,10 @@
             <div class="budget-bar-inner" id="budgetBarInner"></div>
           </div>
         </div>
-        <button class="brutal-btn lime" onclick="openStackModal()">⚡ Проверить наш стек</button>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="brutal-btn" onclick="openStackModal()">⚡ Наш стек</button>
+          <button class="brutal-btn lime" id="marketReadyBtn" onclick="toggleTeamReady()">🚀 Запустить систему</button>
+        </div>
       </div>
 
       <!-- Category Filters -->
@@ -338,12 +351,12 @@
   </main>
 
   <!-- Sticky Mobile/Desktop Bottom Dock -->
-  <div class="bottom-dock">
+  <div class="bottom-dock" id="bottomDock">
     <div class="dock-info">
       <span class="dock-case-pill" id="dockCaseName">01 • Бодрый Енот</span>
-      <span class="dock-budget-text" id="dockBudgetText">Бюджет: $0K / $100K</span>
+      <span class="dock-budget-text" id="dockBudgetText">Стек: $0K / $100K</span>
     </div>
-    <div style="display:flex; gap:8px;">
+    <div style="display:flex; gap:8px;" id="dockRightBtns">
       <a href="#market" class="brutal-btn" style="padding:8px 12px; font-size:12px;">🛒 Маркет</a>
       <button class="brutal-btn lime" style="padding:8px 14px; font-size:12px;" onclick="openStackModal()" id="dockStackBtn">⚡ Наш стек (0)</button>
     </div>
@@ -367,22 +380,60 @@
         <span class="poster-kicker" style="margin-bottom:0;">📲 ОТКРЫТЬ НА ТЕЛЕФОНЕ</span>
         <button class="brutal-btn" style="padding:6px 12px;" onclick="closeQRModal()">✕</button>
       </div>
-      <h3 style="font-family:'Unbounded',sans-serif; font-size:20px; margin-bottom:6px;">Сканируй и выбирай кейс</h3>
-      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;">Наведите камеру смартфона на QR-код, чтобы открыть досье компаний и корзину $100K</p>
+      <h3 style="font-family:'Unbounded',sans-serif; font-size:20px; margin-bottom:6px;">Сканируй и заходи в команду</h3>
+      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;">Наведите камеру смартфона на QR-код, чтобы открыть командный симулятор БИЗНЕС.РЕБУТ</p>
 
       <div id="qrSvgBox" style="display:inline-block; padding:14px; background:#fff; border:var(--border); border-radius:16px; box-shadow:var(--shadow-md); margin-bottom:16px;"></div>
 
       <div style="text-align:left;">
-        <label style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; display:block; margin-bottom:5px;">ССЫЛКА ДЛЯ ГЕНЕРАЦИИ QR (МОЖНО ВСТАВИТЬ СВОЮ):</label>
-        <input id="qrUrlInput" type="text" style="width:100%; padding:10px 12px; border:2px solid var(--ink); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:12.5px;" oninput="updateQR(this.value)" />
+        <label style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; display:block; margin-bottom:5px;">ССЫЛКА ДЛЯ ГЕНЕРАЦИИ QR:</label>
+        <input id="qrUrlInput" type="text" class="brutal-input" style="font-family:'JetBrains Mono',monospace; font-size:12.5px;" oninput="updateQR(this.value)" />
       </div>
     </div>
   </div>
 
-  <script src="./data.js"></script>
-  <script src="./qrcode.js"></script>
+  <!-- MODAL 3: TEAM CREATE / JOIN LOBBY -->
+  <div class="modal-overlay" id="teamLobbyModal" onclick="if(event.target===this) closeTeamLobbyModal()">
+    <div class="modal-card" style="max-width:580px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <span class="poster-kicker" style="margin-bottom:0; background:var(--cobalt); color:#fff;">👥 КОМАНДНЫЙ ШТАБ (ONLINE)</span>
+        <button class="brutal-btn" style="padding:6px 12px;" onclick="closeTeamLobbyModal()">✕</button>
+      </div>
+      <div id="teamLobbyBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: LIVE FORCE-MAJEURE CRISIS / CRASH / VICTORY -->
+  <div class="modal-overlay" id="crisisModal" onclick="if(event.target===this && (!teamState || teamState.phase !== 'crisis')) closeCrisisModal()">
+    <div class="modal-card crisis-modal-card" id="crisisModalCard"></div>
+  </div>
+
+  <!-- MODAL 5: CLOSED ROOT COMMAND CENTER (HOST ONLY) -->
+  <div class="modal-overlay" id="rootModal" onclick="if(event.target===this) closeRootModal()">
+    <div class="modal-card root-modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span class="poster-kicker" style="margin-bottom:0;">👑 ROOT-ПУЛЬТ ВЕДУЩЕГО (ЗАКРЫТЫЙ ДОСТУП)</span>
+          <span id="rootSyncIndicator" style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:var(--ink-muted);"></span>
+        </div>
+        <button class="brutal-btn" style="padding:6px 12px;" onclick="closeRootModal()">✕ Закрыть</button>
+      </div>
+      <div id="rootModalBody"></div>
+    </div>
+  </div>
+
+  <script src="./data.js?v=3"></script>
+  <script src="./qrcode.js?v=3"></script>
   <script>
     const BUDGET_MAX = 100;
+    const INITIAL_CASH = 1000000;
+
+    // Connects both Netlify domain and GitHub Pages QR URL to the live multiplayer backend
+    const API_BASE = (
+      window.location.hostname.endsWith("netlify.app") ||
+      window.location.hostname === "localhost" ||
+      window.location.hostname === "127.0.0.1"
+    ) ? "" : "https://bi-reboot-live.netlify.app";
 
     const ROLES_DATA = [
       {
@@ -393,8 +444,8 @@
         shortName: "CEO / Визионер",
         title: "CEO / Визионер",
         color: "#C8FF00",
-        desc: "Держит фокус команды, следит за временем, отсекает лишние споры и зажигательно питчит решение в финале за 2 минуты.",
-        siteFocus: "Закрепи кейс («📌»), изучи ⚠️ Ловушку кейса и собери структуру речи в «⚡ Наш стек»."
+        desc: "Держит фокус команды, принимает финальный выбор во время кризиса и выступает у доски с разбором решения.",
+        siteFocus: "Создай комнату команды, проверь ⚠️ Ловушку кейса и веди речь спикера после победы."
       },
       {
         id: "econ",
@@ -404,8 +455,8 @@
         shortName: "Экономист (CFO)",
         title: "CFO / Экономист",
         color: "#FFB800",
-        desc: "Хранитель бюджета $100K. Считает, где сгорает маржа бизнеса, отсекает пустой хайп и обосновывает окупаемость (ROI).",
-        siteFocus: "Копай блок «💸 Финансовый рентген» в досье и контролируй шкалу $100K в IT-Маркете."
+        desc: "Хранитель $100K и кассы 1 000 000 ₽. Ищет, где сгорает маржа бизнеса, отсекает пустой хайп и считает окупаемость.",
+        siteFocus: "Копай блок «💸 Финансовый рентген» в досье и следи за лимитом $100K в IT-Маркете."
       },
       {
         id: "psych",
@@ -415,7 +466,7 @@
         shortName: "Психолог и UX",
         title: "Психолог & UX-эксперт",
         color: "#B47EFF",
-        desc: "Адвокат клиентов и сотрудников! Следит, чтобы людям было удобно и не страшно, а уставший персонал не устроил саботаж.",
+        desc: "Адвокат клиентов и сотрудников! Следит, чтобы клиентам не было страшно и сложно, а персонал не устроил саботаж.",
         siteFocus: "Читай «🧠 Перехват чатов и жалоб» в досье и проверь лот #08 «Психология внедрения» ($15K)."
       },
       {
@@ -426,15 +477,26 @@
         shortName: "Архитектор",
         title: "Бизнес-архитектор",
         color: "#00E599",
-        desc: "Собирает отдельные IT-инструменты в единую живую цепочку А ➔ Б ➔ В (кто куда нажимает и как текут данные без ручного хаоса).",
-        siteFocus: "Ищи 💥 Точку разрыва в блоке «⚙️ Процесс AS-IS» и проверяй связность в «⚡ Наш стек»."
+        desc: "Собирает купленные инструменты в единую живую цепочку А ➔ Б ➔ В, чтобы система выдержала удар форс-мажора.",
+        siteFocus: "Ищи 💥 Точку разрыва в «⚙️ Процессе AS-IS» и проверяй авто-диагностику в «⚡ Наш стек»."
       }
     ];
+
+    // Local Player Identity & Fallback Solo State
+    let memberId = localStorage.getItem("bi_member_id");
+    if (!memberId) {
+      memberId = "u_" + Math.random().toString(36).slice(2, 10);
+      localStorage.setItem("bi_member_id", memberId);
+    }
+    let memberName = localStorage.getItem("bi_member_name") || "";
+    let selectedRole = localStorage.getItem("bi_selected_role") || "";
+    let teamCode = localStorage.getItem("bi_team_code") || "";
+    let teamState = null; // Live server state when in a team
+    let serverTimeOffset = 0;
 
     let activeCaseId = localStorage.getItem("bi_active_case") || window.CASES_DATA[0].id;
     let pinnedCaseId = localStorage.getItem("bi_pinned_case") || window.CASES_DATA[0].id;
     let isCaseConfirmed = localStorage.getItem("bi_case_confirmed") === "1" || Boolean(localStorage.getItem("bi_pinned_case"));
-    let selectedRole = localStorage.getItem("bi_selected_role") || "";
     let isGuideCollapsed = localStorage.getItem("bi_guide_collapsed") === "1";
 
     let cartIds = [];
@@ -443,15 +505,72 @@
     } catch (_) { cartIds = []; }
     let marketFilter = "all";
 
-    function saveState() {
+    // Crisis & Audio Tracking
+    let lastAlertedCrisisKey = localStorage.getItem("bi_last_crisis_key") || "";
+    let lastPhaseSeen = "";
+    let isSubmittingCrisis = false;
+
+    // Root Admin State
+    let rootPin = sessionStorage.getItem("bi_root_pin") || "";
+    let rootData = null;
+    let rootActiveTab = "teams"; // "teams" | "catalog"
+    let rootCatalogCase = "enot";
+    const openRootSecrets = new Set();
+
+    function saveLocalState() {
+      localStorage.setItem("bi_member_name", memberName);
+      localStorage.setItem("bi_selected_role", selectedRole);
+      localStorage.setItem("bi_team_code", teamCode);
       localStorage.setItem("bi_active_case", activeCaseId);
       if (isCaseConfirmed) {
         localStorage.setItem("bi_pinned_case", pinnedCaseId);
         localStorage.setItem("bi_case_confirmed", "1");
       }
-      localStorage.setItem("bi_selected_role", selectedRole);
       localStorage.setItem("bi_guide_collapsed", isGuideCollapsed ? "1" : "0");
       localStorage.setItem("bi_cart_ids", JSON.stringify(cartIds));
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatRub(num) {
+      return Math.max(0, Math.round(num || 0)).toLocaleString("ru-RU") + " ₽";
+    }
+
+    function playTone(freq = 640, duration = 0.22, type = "sine") {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.16, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + duration);
+      } catch (_) {}
+    }
+
+    function playCrisisSiren() {
+      playTone(580, 0.2, "sawtooth");
+      setTimeout(() => playTone(420, 0.22, "sawtooth"), 220);
+      setTimeout(() => playTone(580, 0.3, "sawtooth"), 450);
+      if (navigator.vibrate) {
+        try { navigator.vibrate([220, 100, 240]); } catch (_) {}
+      }
+    }
+
+    function playVictoryChime() {
+      playTone(523, 0.15, "triangle");
+      setTimeout(() => playTone(659, 0.15, "triangle"), 160);
+      setTimeout(() => playTone(784, 0.32, "triangle"), 320);
     }
 
     function showToast(msg, bg = "var(--pink)", color = "#FFFFFF") {
@@ -461,7 +580,7 @@
       t.style.color = color;
       t.classList.add("show");
       clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2800);
     }
 
     function getCase(id) {
@@ -470,6 +589,857 @@
 
     function getRole(id) {
       return ROLES_DATA.find(r => r.id === id) || null;
+    }
+
+    function getRoleEmoji(id) {
+      const r = getRole(id);
+      return r ? r.emoji : "👤";
+    }
+
+    // --- API Helper ---
+    async function apiCall(pathOrQuery, options = {}) {
+      const url = `${API_BASE}/api/game${pathOrQuery}`;
+      const headers = { "Content-Type": "application/json", ...(options.headers || {}) };
+      const res = await fetch(url, { ...options, headers });
+      const data = await res.json().catch(() => ({ ok: false, error: "Ошибка ответа сервера" }));
+      if (data && typeof data.serverNow === "number") {
+        serverTimeOffset = data.serverNow - Date.now();
+      }
+      return { status: res.status, data };
+    }
+
+    function computeCurrentTeamCash(t) {
+      if (!t) return INITIAL_CASH;
+      if (t.phase === "crisis" && t.publicCrisis) {
+        const now = Date.now() + serverTimeOffset;
+        const elapsed = Math.max(0, (now - t.publicCrisis.startedAt) / 1000);
+        const start = t.cashAtCrisisStart || INITIAL_CASH;
+        return Math.max(0, start - Math.floor(elapsed * t.publicCrisis.drainPerSec));
+      }
+      return typeof t.liveCash === "number" ? t.liveCash : INITIAL_CASH;
+    }
+
+    // --- Sync Team State into UI ---
+    function applyIncomingTeamState(nextTeam, isInitial = false) {
+      const prevCartJson = JSON.stringify(cartIds);
+      const prevCase = pinnedCaseId;
+      const prevPhase = teamState ? teamState.phase : "";
+
+      teamState = nextTeam;
+      teamCode = nextTeam.code;
+      cartIds = Array.isArray(nextTeam.cartIds) ? [...nextTeam.cartIds] : [];
+
+      if (nextTeam.caseId) {
+        const caseChangedOnServer = prevCase !== nextTeam.caseId;
+        pinnedCaseId = nextTeam.caseId;
+        isCaseConfirmed = Boolean(nextTeam.caseConfirmed);
+        if (isInitial || caseChangedOnServer) {
+          activeCaseId = nextTeam.caseId;
+        }
+      }
+
+      // Sync my role if recorded on server
+      const me = (nextTeam.members || []).find(m => m.id === memberId);
+      if (me && me.role && !selectedRole) {
+        selectedRole = me.role;
+      }
+
+      saveLocalState();
+
+      // Re-render views smoothly when relevant data changed
+      renderTeamHub();
+      if (isInitial || prevCase !== pinnedCaseId) {
+        renderCasesOverview();
+        renderDossier();
+      } else {
+        renderCasesOverview();
+      }
+      if (isInitial || prevCartJson !== JSON.stringify(cartIds) || prevPhase !== nextTeam.phase) {
+        renderMarket();
+      }
+      renderRoles();
+      updateBudgetUI();
+      updateStepperUI();
+
+      // Check for newly triggered crisis!
+      if (nextTeam.phase === "crisis" && nextTeam.publicCrisis) {
+        const cKey = `${nextTeam.code}_${nextTeam.attempt}_${nextTeam.publicCrisis.id}_${nextTeam.publicCrisis.startedAt}`;
+        if (lastAlertedCrisisKey !== cKey) {
+          lastAlertedCrisisKey = cKey;
+          localStorage.setItem("bi_last_crisis_key", cKey);
+          playCrisisSiren();
+          openCrisisModal();
+        } else if (document.getElementById("crisisModal").classList.contains("open") && prevPhase !== "crisis") {
+          renderCrisisModalContent();
+        }
+      } else if (nextTeam.phase === "failed" && prevPhase === "crisis") {
+        playTone(210, 0.35, "sawtooth");
+        openCrisisModal();
+      } else if (nextTeam.phase === "solved" && prevPhase === "crisis") {
+        playVictoryChime();
+        openCrisisModal();
+      } else if (nextTeam.phase === "building" && (prevPhase === "failed" || prevPhase === "solved")) {
+        closeCrisisModal();
+        showToast(`↺ Попытка #${nextTeam.attempt}: касса восстановлена, собирайте новый стек!`, "var(--lime)", "var(--ink)");
+      }
+
+      lastPhaseSeen = nextTeam.phase;
+    }
+
+    async function pollTeamState() {
+      if (!teamCode) return;
+      try {
+        const { status, data } = await apiCall(`?action=state&team=${encodeURIComponent(teamCode)}`);
+        if (status === 404 && data && data.notFound) {
+          leaveTeamLocal("Комната команды была закрыта ведущим");
+          return;
+        }
+        if (data && data.ok && data.team) {
+          applyIncomingTeamState(data.team, !teamState);
+        }
+      } catch (_) {}
+    }
+
+    // Smooth 180ms live ticker during active crisis (updates ONLY numeric labels & bars, never buttons!)
+    let timeoutPollSent = false;
+    setInterval(() => {
+      if (teamState && teamState.phase === "crisis" && teamState.publicCrisis) {
+        const cash = computeCurrentTeamCash(teamState);
+        const startCash = teamState.cashAtCrisisStart || INITIAL_CASH;
+        const pct = Math.max(0, Math.min(100, (cash / startCash) * 100));
+
+        const hubCashEl = document.getElementById("hubLiveCashNum");
+        const hubBarEl = document.getElementById("hubLiveCashBar");
+        if (hubCashEl) hubCashEl.textContent = formatRub(cash);
+        if (hubBarEl) {
+          hubBarEl.style.width = pct + "%";
+          hubBarEl.style.background = pct < 30 ? "var(--pink)" : "var(--amber)";
+        }
+
+        const modalCashEl = document.getElementById("modalLiveCashNum");
+        const modalBarEl = document.getElementById("modalLiveCashBar");
+        if (modalCashEl) modalCashEl.textContent = formatRub(cash);
+        if (modalBarEl) {
+          modalBarEl.style.width = pct + "%";
+          modalBarEl.style.background = pct < 30 ? "#FFFFFF" : "var(--lime)";
+        }
+
+        const dockBudget = document.getElementById("dockBudgetText");
+        if (dockBudget) {
+          dockBudget.textContent = `🚨 КАССА: ${formatRub(cash)}`;
+        }
+
+        if (cash <= 0 && !timeoutPollSent) {
+          timeoutPollSent = true;
+          pollTeamState().finally(() => { setTimeout(() => { timeoutPollSent = false; }, 2000); });
+        }
+      }
+    }, 180);
+
+    // Background polling loop (1.8s)
+    setInterval(() => {
+      if (teamCode) pollTeamState();
+    }, 1800);
+
+    // --- Render Team Command Hub ---
+    function renderTeamHub() {
+      const shell = document.getElementById("teamHubShell");
+      const headerBtn = document.getElementById("headerTeamBtn");
+
+      if (!teamCode || !teamState) {
+        headerBtn.textContent = "👥 Команда";
+        headerBtn.classList.remove("lime");
+        shell.innerHTML = `
+          <div class="team-lobby-banner">
+            <div>
+              <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:var(--lime); margin-bottom:4px;">
+                🟢 МУЛЬТИПЛЕЕР АУДИТОРИИ • РЕАЛЬНОЕ ВРЕМЯ
+              </div>
+              <h3 style="font-family:'Unbounded',sans-serif; font-size:clamp(17px, 2vw, 22px); line-height:1.2;">
+                Вы пока не в команде — объединитесь с ребятами за вашим столом!
+              </h3>
+              <p style="font-size:13.5px; color:rgba(255,255,255,0.82); margin-top:4px;">
+                Создайте штаб команды (получите 4-значный код) или войдите к своим, чтобы вместе собирать стек $100K и отражать кризисы.
+              </p>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="brutal-btn lime" onclick="openTeamLobbyModal('create')">➕ Создать команду</button>
+              <button class="brutal-btn" onclick="openTeamLobbyModal('join')">🔑 Войти по коду</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      headerBtn.textContent = `🟢 #${teamState.code}`;
+      headerBtn.classList.add("lime");
+
+      const t = teamState;
+      const c = getCase(t.caseId);
+      const cash = computeCurrentTeamCash(t);
+      const startCash = t.cashAtCrisisStart || INITIAL_CASH;
+      const cashPct = Math.max(0, Math.min(100, (cash / startCash) * 100));
+
+      let phaseLabel = "🛠 СБОРКА IT-СТЕКА";
+      let phaseClass = "phase-building";
+      if (t.phase === "ready") { phaseLabel = "🟢 СИСТЕМА ЗАПУЩЕНА"; phaseClass = "phase-ready"; }
+      else if (t.phase === "crisis") { phaseLabel = "🚨 ФОРС-МАЖОР! КАССА ГОРИТ"; phaseClass = "phase-crisis"; }
+      else if (t.phase === "failed") { phaseLabel = "💥 КРАХ ПОПЫТКИ — НУЖЕН РЕСТАРТ"; phaseClass = "phase-failed"; }
+      else if (t.phase === "solved") { phaseLabel = "🏆 БИЗНЕС СПАСЁН!"; phaseClass = "phase-solved"; }
+
+      const membersHtml = (t.members || []).map(m => `
+        <span class="member-chip ${m.id === memberId ? 'me' : ''}">
+          ${getRoleEmoji(m.role)} ${escapeHtml(m.name)}
+        </span>
+      `).join("");
+
+      const latestLog = (t.log && t.log.length > 0)
+        ? `${t.log[0].time} • ${escapeHtml(t.log[0].text)}`
+        : "Штаб создан — выберите кейс и инструменты в IT-Маркете!";
+
+      let actionBtnHtml = "";
+      if (t.phase === "building") {
+        actionBtnHtml = t.cartIds.length > 0
+          ? `<button class="brutal-btn lime" onclick="toggleTeamReady(true)">🚀 Запустить систему (мы готовы!)</button>`
+          : `<a href="#market" class="brutal-btn lime">🛒 Выбрать инструменты ($100K) ↓</a>`;
+      } else if (t.phase === "ready") {
+        actionBtnHtml = `
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="brutal-btn" onclick="toggleTeamReady(false)">✎ Изменить стек</button>
+            <span class="brutal-btn ink" style="cursor:default;">⏳ Ожидайте удар рынка...</span>
+          </div>
+        `;
+      } else if (t.phase === "crisis") {
+        actionBtnHtml = `<button class="brutal-btn pink" onclick="openCrisisModal()">🚨 ОТКРЫТЬ ЭКРАН КРИЗИСА И СПАСТИ КАССУ!</button>`;
+      } else if (t.phase === "failed") {
+        actionBtnHtml = `
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="brutal-btn" onclick="openCrisisModal()">🔎 Причина краха</button>
+            <button class="brutal-btn lime" onclick="restartTeamAttempt()">↺ Начать заново и пересобрать стек ($100K)</button>
+          </div>
+        `;
+      } else if (t.phase === "solved") {
+        actionBtnHtml = `
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="brutal-btn lime" onclick="openCrisisModal()">🎤 Открыть карточку спикера</button>
+            <button class="brutal-btn" onclick="restartTeamAttempt()">↺ Сыграть ещё попытку</button>
+          </div>
+        `;
+      }
+
+      shell.innerHTML = `
+        <div class="team-room-header">
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <span class="room-code-pill" onclick="copyRoomCode()" title="Нажмите, чтобы скопировать код комнаты">
+              КОД: #${escapeHtml(t.code)} 📋
+            </span>
+            <strong style="font-family:'Unbounded',sans-serif; font-size:17px;">${escapeHtml(t.name)}</strong>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--lime);">• ПОПЫТКА #${t.attempt}</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span class="phase-badge ${phaseClass}">${phaseLabel}</span>
+            <button class="brutal-btn" style="padding:5px 10px; font-size:11px;" onclick="openTeamLobbyModal('info')">⚙️ Штаб</button>
+          </div>
+        </div>
+
+        <div class="team-room-body">
+          <div class="team-meters-grid">
+            <div class="meter-box ${t.phase === 'crisis' ? 'crisis-burn' : ''}">
+              <div class="meter-label">
+                ${t.phase === 'crisis' && t.publicCrisis
+                  ? `🚨 КАССА СГОРАЕТ (-${t.publicCrisis.drainPerSec.toLocaleString("ru-RU")} ₽/СЕК)`
+                  : '🏦 ОПЕРАЦИОННАЯ КАССА БИЗНЕСА'
+                }
+              </div>
+              <div class="cash-big-num ${t.phase === 'crisis' ? 'burning' : ''}" id="hubLiveCashNum">${formatRub(cash)}</div>
+              <div class="cash-bar-track">
+                <div class="cash-bar-fill" id="hubLiveCashBar" style="width:${cashPct}%; background:${t.phase === 'crisis' ? 'var(--pink)' : (cash === 0 ? 'var(--pink)' : 'var(--mint)')};"></div>
+              </div>
+            </div>
+
+            <div class="meter-box">
+              <div class="meter-label">📌 КЕЙС И БЮДЖЕТ IT-МАРКЕТА</div>
+              <div style="font-family:'Unbounded',sans-serif; font-size:15.5px; font-weight:800; margin-bottom:4px;">
+                ${c.num} • ${escapeHtml(c.shortName)}
+              </div>
+              <div style="font-family:'JetBrains Mono',monospace; font-size:13px; font-weight:800;">
+                Стек: $${t.spentBudget}K из $100K (${t.cartIds.length} инстр.)
+              </div>
+            </div>
+
+            <div class="meter-box">
+              <div class="meter-label">👥 КОМАНДА ОНЛАЙН (${(t.members || []).length})</div>
+              <div class="members-chips">${membersHtml}</div>
+            </div>
+          </div>
+
+          <div class="team-room-footer">
+            <div class="team-log-line" title="${escapeHtml(latestLog)}">📡 ${latestLog}</div>
+            ${actionBtnHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function copyRoomCode() {
+      if (!teamCode) return;
+      navigator.clipboard.writeText(teamCode).then(() => {
+        showToast(`📋 Код команды #${teamCode} скопирован! Продиктуйте его своим тиммейтам`, "var(--lime)", "var(--ink)");
+      }).catch(() => {});
+    }
+
+    // --- Team Lobby Modal (Create / Join / Manage) ---
+    async function openTeamLobbyModal(mode = "") {
+      const modal = document.getElementById("teamLobbyModal");
+      const body = document.getElementById("teamLobbyBody");
+      modal.classList.add("open");
+
+      if (teamCode && teamState && mode !== "create" && mode !== "join") {
+        const logHtml = (teamState.log || []).map(l => `
+          <div style="font-size:12px; padding:6px 0; border-bottom:1px dashed rgba(13,13,17,0.15);">
+            <strong style="font-family:'JetBrains Mono',monospace;">${escapeHtml(l.time)}</strong> — ${escapeHtml(l.text)}
+          </div>
+        `).join("");
+
+        const histHtml = (teamState.history || []).length > 0
+          ? teamState.history.map(h => `
+              <div style="font-size:12.5px; padding:8px 10px; border-radius:8px; border:1.5px solid var(--ink); background:${h.result === 'solved' ? '#E6FFF5' : '#FFF0F4'};">
+                <strong>Попытка #${h.attempt} (${h.result === 'solved' ? '✅ ПОБЕДА' : '💥 КРАХ'}):</strong> ${escapeHtml(h.crisisTitle)} — ${escapeHtml(h.reason)}
+              </div>
+            `).join("")
+          : `<div style="font-size:12.5px; color:var(--ink-muted);">Пока не было ударов форс-мажора.</div>`;
+
+        body.innerHTML = `
+          <div style="background:var(--bg); border:2px solid var(--ink); border-radius:14px; padding:16px; margin-bottom:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:var(--ink-muted);">ВАША КОМАНДА</div>
+                <h3 style="font-family:'Unbounded',sans-serif; font-size:20px;">${escapeHtml(teamState.name)}</h3>
+              </div>
+              <div style="font-family:'Unbounded',sans-serif; font-size:22px; font-weight:900; background:var(--lime); padding:6px 14px; border:2px solid var(--ink); border-radius:10px;">
+                #${escapeHtml(teamState.code)}
+              </div>
+            </div>
+            <p style="font-size:13px; color:var(--ink-soft); margin-top:8px;">
+              Скажите соседям по столу ввести код <strong>${escapeHtml(teamState.code)}</strong> в кнопке «👥 Команда → Войти по коду», чтобы видеть все действия команды вживую!
+            </p>
+          </div>
+
+          <div style="margin-bottom:14px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; margin-bottom:6px;">📜 ИСТОРИЯ ПОПЫТОК КОМАНДЫ:</div>
+            <div style="display:grid; gap:6px;">${histHtml}</div>
+          </div>
+
+          <div style="margin-bottom:16px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; margin-bottom:6px;">📡 ЖИВОЙ ЖУРНАЛ ДЕЙСТВИЙ:</div>
+            <div style="max-height:150px; overflow-y:auto; background:var(--bg); border:1.5px solid var(--ink); border-radius:10px; padding:8px 12px;">
+              ${logHtml || "Нет записей"}
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+            <button class="brutal-btn" onclick="leaveTeamLocal('Вы вышли из комнаты команды'); closeTeamLobbyModal();">🚪 Выйти из этой команды</button>
+            <button class="brutal-btn lime" onclick="closeTeamLobbyModal()">Готово</button>
+          </div>
+        `;
+        return;
+      }
+
+      const activeTab = mode === "join" ? "join" : "create";
+      const roleOptions = ROLES_DATA.map(r => `
+        <option value="${r.id}" ${selectedRole === r.id ? 'selected' : ''}>${r.emoji} ${r.title}</option>
+      `).join("");
+      const caseOptions = window.CASES_DATA.map(c => `
+        <option value="${c.id}" ${pinnedCaseId === c.id ? 'selected' : ''}>${c.num} • ${c.title}</option>
+      `).join("");
+
+      body.innerHTML = `
+        <div style="display:flex; gap:8px; margin-bottom:16px;">
+          <button class="brutal-btn ${activeTab === 'create' ? 'lime' : ''}" style="flex:1;" onclick="openTeamLobbyModal('create')">➕ Создать команду</button>
+          <button class="brutal-btn ${activeTab === 'join' ? 'lime' : ''}" style="flex:1;" onclick="openTeamLobbyModal('join')">🔑 Войти в команду</button>
+        </div>
+
+        ${activeTab === "create" ? `
+          <form onsubmit="submitCreateTeam(event)" style="display:grid; gap:12px;">
+            <div>
+              <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">НАЗВАНИЕ ВАШЕЙ КОМАНДЫ:</label>
+              <input id="inpTeamName" class="brutal-input" placeholder="Например: Антикризис ПРО" required maxlength="36" />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div>
+                <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">ВАШЕ ИМЯ:</label>
+                <input id="inpMemberName" class="brutal-input" placeholder="Ваше имя" value="${escapeHtml(memberName)}" required maxlength="24" />
+              </div>
+              <div>
+                <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">ВАША РОЛЬ:</label>
+                <select id="inpMemberRole" class="brutal-select">${roleOptions}</select>
+              </div>
+            </div>
+            <div>
+              <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">КАКОЙ БИЗНЕС СПАСАЕМ (МОЖНО СМЕНИТЬ ПОЗЖЕ):</label>
+              <select id="inpTeamCase" class="brutal-select">${caseOptions}</select>
+            </div>
+            <button type="submit" class="brutal-btn lime" style="padding:13px; font-size:13.5px; margin-top:4px;">
+              🚀 Создать комнату и получить 4-значный код
+            </button>
+          </form>
+        ` : `
+          <form onsubmit="submitJoinTeam(event)" style="display:grid; gap:12px;">
+            <div>
+              <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">4-ЗНАЧНЫЙ КОД КОМАНДЫ (СПРОСИТЕ У ТИММЕЙТА):</label>
+              <input id="inpJoinCode" class="brutal-input" placeholder="Например: 4821" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" style="font-family:'Unbounded',sans-serif; font-size:20px; text-align:center; letter-spacing:0.15em;" required />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div>
+                <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">ВАШЕ ИМЯ:</label>
+                <input id="inpJoinName" class="brutal-input" placeholder="Ваше имя" value="${escapeHtml(memberName)}" required maxlength="24" />
+              </div>
+              <div>
+                <label style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; display:block; margin-bottom:4px;">ВАША РОЛЬ:</label>
+                <select id="inpJoinRole" class="brutal-select">${roleOptions}</select>
+              </div>
+            </div>
+            <button type="submit" class="brutal-btn lime" style="padding:13px; font-size:13.5px;">
+              🔑 Подключиться к команде
+            </button>
+          </form>
+
+          <div style="margin-top:16px; padding-top:14px; border-top:2px dashed rgba(13,13,17,0.18);">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:var(--ink-muted); margin-bottom:6px;">
+              ИЛИ ВЫБЕРИТЕ УЖЕ ОТКРЫТУЮ КОМАНДУ В АУДИТОРИИ:
+            </div>
+            <div id="openTeamsContainer" class="open-teams-list">
+              <div style="font-size:12.5px; color:var(--ink-muted);">Загрузка активных команд...</div>
+            </div>
+          </div>
+        `}
+      `;
+
+      if (activeTab === "join") {
+        loadOpenTeamsForJoin();
+      }
+    }
+
+    function closeTeamLobbyModal() {
+      document.getElementById("teamLobbyModal").classList.remove("open");
+    }
+
+    async function loadOpenTeamsForJoin() {
+      const box = document.getElementById("openTeamsContainer");
+      if (!box) return;
+      try {
+        const { data } = await apiCall("?action=lobby");
+        if (!box) return;
+        if (!data.ok || !data.teams || data.teams.length === 0) {
+          box.innerHTML = `<div style="font-size:12.5px; color:var(--ink-muted);">Пока нет созданных комнат — нажмите «➕ Создать команду»!</div>`;
+          return;
+        }
+        box.innerHTML = data.teams.map(t => {
+          const c = getCase(t.caseId);
+          return `
+            <div class="open-team-row">
+              <div>
+                <strong style="font-size:14px;">#${escapeHtml(t.code)} • ${escapeHtml(t.name)}</strong>
+                <div style="font-size:11.5px; color:var(--ink-muted);">${c.num} ${escapeHtml(c.shortName)} • Участников: ${t.membersCount}</div>
+              </div>
+              <button type="button" class="brutal-btn lime" style="padding:6px 11px; font-size:11.5px;" onclick="prefillJoinCode('${escapeHtml(t.code)}')">
+                Выбрать #${escapeHtml(t.code)}
+              </button>
+            </div>
+          `;
+        }).join("");
+      } catch (_) {
+        if (box) box.innerHTML = `<div style="font-size:12.5px; color:var(--pink);">Не удалось загрузить список комнат — введите 4 цифры кода вручную.</div>`;
+      }
+    }
+
+    function prefillJoinCode(code) {
+      const inp = document.getElementById("inpJoinCode");
+      if (inp) {
+        inp.value = code;
+        const nameInp = document.getElementById("inpJoinName");
+        if (nameInp && !nameInp.value.trim()) nameInp.focus();
+      }
+    }
+
+    async function submitCreateTeam(e) {
+      e.preventDefault();
+      const tName = document.getElementById("inpTeamName").value.trim();
+      const mName = document.getElementById("inpMemberName").value.trim();
+      const mRole = document.getElementById("inpMemberRole").value;
+      const cId = document.getElementById("inpTeamCase").value;
+      if (!tName || !mName) return;
+
+      memberName = mName;
+      selectedRole = mRole;
+      saveLocalState();
+
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          body: JSON.stringify({
+            action: "create_team",
+            teamName: tName,
+            memberName: mName,
+            memberId,
+            role: mRole,
+            caseId: cId,
+            caseConfirmed: true,
+            initialCart: cartIds
+          })
+        });
+        if (!data.ok) {
+          showToast(data.error || "Ошибка создания команды");
+          return;
+        }
+        applyIncomingTeamState(data.team, true);
+        closeTeamLobbyModal();
+        showToast(`🎉 Команда создана! Ваш код для тиммейтов: #${data.team.code}`, "var(--lime)", "var(--ink)");
+      } catch (_) {
+        showToast("Ошибка соединения с сервером мультиплеера");
+      }
+    }
+
+    async function submitJoinTeam(e) {
+      e.preventDefault();
+      const code = document.getElementById("inpJoinCode").value.trim();
+      const mName = document.getElementById("inpJoinName").value.trim();
+      const mRole = document.getElementById("inpJoinRole").value;
+      if (!code || !mName) return;
+
+      memberName = mName;
+      selectedRole = mRole;
+      saveLocalState();
+
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          body: JSON.stringify({
+            action: "join_team",
+            teamCode: code,
+            memberName: mName,
+            memberId,
+            role: mRole
+          })
+        });
+        if (!data.ok) {
+          showToast(data.error || "Не удалось найти команду");
+          return;
+        }
+        applyIncomingTeamState(data.team, true);
+        closeTeamLobbyModal();
+        showToast(`👋 Вы в штабе «${data.team.name}» (#${data.team.code})!`, "var(--lime)", "var(--ink)");
+      } catch (_) {
+        showToast("Ошибка соединения с сервером мультиплеера");
+      }
+    }
+
+    function leaveTeamLocal(msg) {
+      teamCode = "";
+      teamState = null;
+      saveLocalState();
+      renderTeamHub();
+      renderMarket();
+      updateBudgetUI();
+      updateStepperUI();
+      if (msg) showToast(msg, "var(--ink)", "#FFFFFF");
+    }
+
+    async function toggleTeamReady(forceVal) {
+      if (!teamCode || !teamState) {
+        openTeamLobbyModal("create");
+        showToast("Сначала создайте или войдите в команду, чтобы запустить систему!", "var(--amber)", "var(--ink)");
+        return;
+      }
+      const targetReady = typeof forceVal === "boolean" ? forceVal : (teamState.phase !== "ready");
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          body: JSON.stringify({
+            action: "set_ready",
+            teamCode,
+            memberName: memberName || "Участник",
+            ready: targetReady
+          })
+        });
+        if (!data.ok) {
+          showToast(data.error || "Не удалось обновить статус");
+          return;
+        }
+        applyIncomingTeamState(data.team);
+        if (targetReady) {
+          showToast("🟢 IT-система запущена! Будьте начеку — рынок готовит удар!", "var(--lime)", "var(--ink)");
+        }
+      } catch (_) {
+        showToast("Ошибка связи с сервером");
+      }
+    }
+
+    // --- CRISIS, CRASH & VICTORY MODAL ---
+    function openCrisisModal() {
+      if (!teamState) return;
+      renderCrisisModalContent();
+      document.getElementById("crisisModal").classList.add("open");
+    }
+
+    function closeCrisisModal() {
+      document.getElementById("crisisModal").classList.remove("open");
+    }
+
+    function renderCrisisModalContent() {
+      const box = document.getElementById("crisisModalCard");
+      if (!box || !teamState) return;
+      const t = teamState;
+      const c = getCase(t.caseId);
+
+      // 1. ACTIVE CRISIS
+      if (t.phase === "crisis" && t.publicCrisis) {
+        const cr = t.publicCrisis;
+        const cash = computeCurrentTeamCash(t);
+        const startCash = t.cashAtCrisisStart || INITIAL_CASH;
+        const pct = Math.max(0, Math.min(100, (cash / startCash) * 100));
+
+        const boughtPills = t.cartIds.length > 0
+          ? t.cartIds.map(id => {
+              const item = window.MARKET_DATA.find(m => m.id === id);
+              return item ? `<span class="passport-chip">#${item.num} <strong>${escapeHtml(item.name)}</strong></span>` : "";
+            }).join("")
+          : `<span style="color:var(--pink); font-weight:800;">⚠️ КОРЗИНА ПУСТА ($0K) — ВЫ НЕ КУПИЛИ ИНСТРУМЕНТЫ!</span>`;
+
+        const optsHtml = (cr.options || []).map(opt => `
+          <button type="button" class="crisis-opt-btn" onclick="submitCrisisDecision('${escapeHtml(opt.id)}')" ${isSubmittingCrisis ? 'disabled' : ''}>
+            <span class="crisis-opt-letter">${escapeHtml(opt.id)}</span>
+            <span>${escapeHtml(opt.text)}</span>
+          </button>
+        `).join("");
+
+        box.innerHTML = `
+          <div class="crisis-siren-top">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px;">
+              <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; background:var(--ink); color:var(--lime); padding:4px 9px; border-radius:6px;">
+                🚨 ВНЕЗАПНЫЙ ФОРС-МАЖОР • ПОПЫТКА #${t.attempt}
+              </span>
+              <button class="brutal-btn" style="padding:4px 10px; font-size:11px;" onclick="closeCrisisModal()" title="Свернуть к досье (таймер продолжает идти!)">Свернуть</button>
+            </div>
+            <h3 style="font-family:'Unbounded',sans-serif; font-size:clamp(18px, 2.3vw, 24px); line-height:1.18; margin-bottom:12px;">
+              ${escapeHtml(cr.title)}
+            </h3>
+            <div style="background:rgba(13,13,17,0.32); border:2px solid #FFFFFF; border-radius:12px; padding:12px 14px;">
+              <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800;">
+                  💸 КАССА КОМПАНИИ ТАЕТ (-${cr.drainPerSec.toLocaleString("ru-RU")} ₽/СЕК):
+                </span>
+                <span style="font-family:'Unbounded',sans-serif; font-size:24px; font-weight:900;" id="modalLiveCashNum">${formatRub(cash)}</span>
+              </div>
+              <div class="cash-bar-track" style="border-color:#FFFFFF; height:14px;">
+                <div class="cash-bar-fill" id="modalLiveCashBar" style="width:${pct}%; background:var(--lime);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="crisis-modal-body">
+            <div style="background:var(--bg); border:2px solid var(--ink); border-radius:12px; padding:14px 16px; margin-bottom:14px; font-size:14px; line-height:1.5;">
+              <strong style="display:block; font-family:'JetBrains Mono',monospace; font-size:11.5px; margin-bottom:4px;">ЧТО ПРОИСХОДИТ ПРЯМО СЕЙЧАС В «${escapeHtml(c.shortName.toUpperCase())}»:</strong>
+              ${escapeHtml(cr.story)}
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:var(--ink-muted); margin-bottom:6px;">
+                🔒 ВАШ ЗАПУЩЕННЫЙ IT-СТЕК (ПРОВЕРЯЕТСЯ АВТОМАТИЧЕСКИ ПРИ ОТВЕТЕ):
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;">${boughtPills}</div>
+            </div>
+
+            <div>
+              <div style="font-family:'Unbounded',sans-serif; font-size:14.5px; font-weight:800;">
+                ⚡ Выберите антикризисное решение команды (одна попытка!):
+              </div>
+              <p style="font-size:12.5px; color:var(--ink-soft); margin-top:2px;">
+                Внимание: решение сработает только если оно верное по сути И опирается на купленные вами инструменты в стеке!
+              </p>
+              <div class="crisis-options-grid">${optsHtml}</div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 2. FAILED ATTEMPT -> RESTART & REBUILD STACK
+      if (t.phase === "failed") {
+        const out = t.lastOutcome || {};
+        box.innerHTML = `
+          <div class="crisis-siren-top failed-top">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; background:var(--pink); color:#fff; padding:4px 9px; border-radius:6px;">
+                💥 КРАХ ПОПЫТКИ #${t.attempt} • КАССА: 0 ₽
+              </span>
+              <button class="brutal-btn" style="padding:4px 10px; font-size:11px;" onclick="closeCrisisModal()">✕</button>
+            </div>
+            <h3 style="font-family:'Unbounded',sans-serif; font-size:22px; line-height:1.2;">
+              Бизнес не выдержал форс-мажора!
+            </h3>
+          </div>
+
+          <div class="crisis-modal-body">
+            <div style="background:#FFF0F4; border:2.5px solid var(--ink); border-radius:14px; padding:16px; margin-bottom:16px;">
+              <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:var(--pink); margin-bottom:6px;">
+                ДИАГНОЗ ПРОВАЛА (${escapeHtml(out.crisisTitle || "Кризис")}):
+              </div>
+              <p style="font-size:14.5px; font-weight:600; line-height:1.48;">
+                ${escapeHtml(out.message || "Система не справилась с нагрузкой — пересоберите стек в IT-Маркете!")}
+              </p>
+              ${out.chosenOption ? `
+                <div style="font-size:12px; color:var(--ink-muted); margin-top:8px;">
+                  Выбранный ход (${escapeHtml(out.byMember || "команда")}): Вариант ${escapeHtml(out.chosenOption)}
+                </div>
+              ` : ""}
+            </div>
+
+            <div style="background:var(--bg); border:2px dashed var(--ink); border-radius:12px; padding:14px; margin-bottom:18px; font-size:13.5px;">
+              <strong>Что делать дальше?</strong> Перечитайте финансовые дыры и боли людей в досье <strong>«${escapeHtml(c.shortName)}»</strong>, нажмите кнопку ниже, выберите <strong>другую связку инструментов на $100K</strong> и снова запустите систему до победного!
+            </div>
+
+            <button class="brutal-btn lime" style="width:100%; padding:15px; font-size:14px;" onclick="restartTeamAttempt()">
+              ↺ НАЧАТЬ ЗАНОВО И ВЫБРАТЬ ДРУГИЕ ИНСТРУМЕНТЫ В МАРКЕТЕ ($100K)
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      // 3. SOLVED -> SPEAKER PREPARATION CARD
+      if (t.phase === "solved") {
+        const s = t.solvedSummary || {};
+        const wonLots = (s.winningCart || t.cartIds || []).map(id => {
+          const item = window.MARKET_DATA.find(m => m.id === id);
+          return item ? `<li><strong>#${item.num} ${escapeHtml(item.name)}</strong> ($${item.price}K)</li>` : "";
+        }).join("");
+
+        box.innerHTML = `
+          <div class="crisis-siren-top solved-top">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; background:var(--ink); color:var(--lime); padding:4px 9px; border-radius:6px;">
+                🏆 ПОБЕДА С ПОПЫТКИ #${s.attempt || t.attempt} • КРИЗИС ОТБИТ!
+              </span>
+              <button class="brutal-btn" style="padding:4px 10px; font-size:11px;" onclick="closeCrisisModal()">✕</button>
+            </div>
+            <h3 style="font-family:'Unbounded',sans-serif; font-size:22px; line-height:1.18;">
+              Утечка остановлена! Спасено в кассе: ${formatRub(s.savedCash != null ? s.savedCash : t.liveCash)}
+            </h3>
+          </div>
+
+          <div class="crisis-modal-body">
+            <div style="background:#E6FFF5; border:2px solid var(--ink); border-radius:12px; padding:14px 16px; margin-bottom:14px; font-size:13.5px;">
+              <div><strong>Компания:</strong> ${escapeHtml(c.title)}</div>
+              <div style="margin-top:4px;"><strong>Отражённый удар:</strong> ${escapeHtml(s.crisisTitle || "")}</div>
+              <div style="margin-top:4px;"><strong>Антикризисный шаг:</strong> Вариант ${escapeHtml(s.chosenOption || "")} — ${escapeHtml(s.chosenText || "")}</div>
+              <div style="margin-top:6px;"><strong>Победный IT-стек ($${s.spentBudget || t.spentBudget}K / $100K):</strong></div>
+              <ul style="padding-left:18px; margin-top:4px;">${wonLots}</ul>
+            </div>
+
+            <div style="background:#FFF9DB; border:2.5px solid var(--ink); border-radius:14px; padding:15px 16px; margin-bottom:16px;">
+              <div style="font-family:'Unbounded',sans-serif; font-size:14.5px; font-weight:800; margin-bottom:8px;">
+                🎤 Карточка для выступления вашего спикера у доски:
+              </div>
+              <ol style="padding-left:18px; font-size:13.5px; display:grid; gap:6px; line-height:1.42;">
+                <li><strong>Что случилось и почему таяли деньги?</strong> Опишите суть кризиса и корень боли компании (в экономике и психологии).</li>
+                <li><strong>Как вы это решили?</strong> Покажите вашу связку инструментов на $100K и расскажите, если меняли стек после прошлых попыток.</li>
+                <li><strong>ПОЧЕМУ это сработало?</strong> Докажите, как именно ваша цепочка закрыла финансовую дыру и почему люди не устроили саботаж <em>(если не объясните механику — ведущий откроет секретный разбор!)</em>.</li>
+              </ol>
+            </div>
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="brutal-btn lime" style="flex:1; padding:13px;" onclick="copySpeakerPitch()">
+                📋 Скопировать шпаргалку спикера
+              </button>
+              <button class="brutal-btn" style="padding:13px;" onclick="closeCrisisModal()">Закрыть</button>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    async function submitCrisisDecision(optionId) {
+      if (!teamCode || !teamState || isSubmittingCrisis) return;
+      isSubmittingCrisis = true;
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          body: JSON.stringify({
+            action: "resolve_crisis",
+            teamCode,
+            memberName: memberName || "Участник",
+            optionId
+          })
+        });
+        isSubmittingCrisis = false;
+        if (!data.ok) {
+          showToast(data.error || "Ошибка отправки ответа");
+          return;
+        }
+        applyIncomingTeamState(data.team);
+        renderCrisisModalContent();
+      } catch (_) {
+        isSubmittingCrisis = false;
+        showToast("Ошибка соединения с сервером");
+      }
+    }
+
+    async function restartTeamAttempt() {
+      if (!teamCode) return;
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          body: JSON.stringify({
+            action: "restart_attempt",
+            teamCode,
+            memberName: memberName || "Участник",
+            keepCart: false
+          })
+        });
+        if (!data.ok) {
+          showToast(data.error || "Не удалось перезапустить попытку");
+          return;
+        }
+        applyIncomingTeamState(data.team);
+        closeCrisisModal();
+        document.getElementById("market").scrollIntoView({ behavior: "smooth" });
+      } catch (_) {
+        showToast("Ошибка соединения с сервером");
+      }
+    }
+
+    function copySpeakerPitch() {
+      if (!teamState) return;
+      const c = getCase(teamState.caseId);
+      const s = teamState.solvedSummary || {};
+      const items = (s.winningCart || teamState.cartIds || [])
+        .map(id => window.MARKET_DATA.find(m => m.id === id))
+        .filter(Boolean);
+      const text = [
+        `БИЗНЕС.РЕБУТ — Выступление команды «${teamState.name}» (#${teamState.code})`,
+        `Кейс: ${c.title}`,
+        `Победа с попытки: #${s.attempt || teamState.attempt} (Спасено в кассе: ${formatRub(s.savedCash != null ? s.savedCash : teamState.liveCash)})`,
+        `Пережитый форс-мажор: ${s.crisisTitle || ""}`,
+        `Наш антикризисный ход: (${s.chosenOption}) ${s.chosenText || ""}`,
+        `Купленный IT-стек ($${s.spentBudget || teamState.spentBudget}K из $100K):`,
+        ...items.map(i => `• #${i.num} ${i.name} ($${i.price}K)`),
+        ``,
+        `Обязательно озвучить залу:`,
+        `1) ПОЧЕМУ у бизнеса сгорали деньги (корень проблемы в экономике и людях)`,
+        `2) КАК инструменты передают данные друг другу (А -> Б -> В)`,
+        `3) ПОЧЕМУ клиенты и сотрудники приняли это решение без бунта`
+      ].join("\n");
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("✓ Шпаргалка спикера скопирована!", "var(--lime)", "var(--ink)");
+      }).catch(() => {});
+    }
+
+    function handleStep4Click(e) {
+      if (teamState && (teamState.phase === "crisis" || teamState.phase === "failed" || teamState.phase === "solved")) {
+        e.preventDefault();
+        openCrisisModal();
+      }
     }
 
     // --- Onboarding Collapse Toggle ---
@@ -483,7 +1453,7 @@
 
     function toggleOnboarding() {
       isGuideCollapsed = !isGuideCollapsed;
-      saveState();
+      saveLocalState();
       applyOnboardingCollapseUI();
     }
 
@@ -516,7 +1486,7 @@
       }).join("");
     }
 
-    function selectRole(roleId) {
+    async function selectRole(roleId) {
       if (selectedRole === roleId) {
         selectedRole = "";
         showToast("Подсветка роли отключена", "var(--ink)", "#FFFFFF");
@@ -527,11 +1497,27 @@
           showToast(`${r.emoji} Ваша роль: ${r.shortName} — нужные блоки подсвечены в досье!`, "var(--lime)", "var(--ink)");
         }
       }
-      saveState();
+      saveLocalState();
       renderRoles();
       renderDossier();
       renderMarket();
       updateStepperUI();
+
+      if (teamCode) {
+        try {
+          const { data } = await apiCall("", {
+            method: "POST",
+            body: JSON.stringify({
+              action: "update_role",
+              teamCode,
+              memberId,
+              memberName: memberName || "Участник",
+              role: selectedRole
+            })
+          });
+          if (data.ok && data.team) applyIncomingTeamState(data.team);
+        } catch (_) {}
+      }
     }
 
     // --- Update Live 4-Step Player Progress Bar ---
@@ -540,13 +1526,14 @@
       const pinned = getCase(pinnedCaseId);
       const spent = getSpent();
 
-      // Step 1: Role
+      // Step 1: Team & Role
       const s1 = document.getElementById("stepCard1");
-      s1.classList.toggle("done", Boolean(roleObj));
-      document.getElementById("stepStatus1").textContent = roleObj ? "✓ ВЫБРАНО" : "ШАГ 1";
-      document.getElementById("stepSub1").textContent = roleObj
-        ? `${roleObj.emoji} Вы: ${roleObj.shortName}`
-        : "Нажмите на свою роль из 4 карточек ↓";
+      const inTeam = Boolean(teamCode && teamState);
+      s1.classList.toggle("done", inTeam);
+      document.getElementById("stepStatus1").textContent = inTeam ? `🟢 #${teamCode}` : "ШАГ 1";
+      document.getElementById("stepSub1").textContent = inTeam
+        ? `${escapeHtml(teamState.name)} ${roleObj ? '• ' + roleObj.emoji + ' ' + roleObj.shortName : ''}`
+        : "Нажмите, чтобы создать или войти в команду";
 
       // Step 2: Case selection
       const s2 = document.getElementById("stepCard2");
@@ -556,22 +1543,39 @@
         ? `📌 ${pinned.num} • ${pinned.shortName}`
         : "Откройте свой бизнес и нажмите «📌 Выбрать»";
 
-      // Step 3: Dossier
+      // Step 3: IT-Market Stack
       const s3 = document.getElementById("stepCard3");
-      s3.classList.toggle("done", isCaseConfirmed);
-      document.getElementById("stepStatus3").textContent = isCaseConfirmed ? `КЕЙС #${pinned.num}` : "ШАГ 3";
-      document.getElementById("stepSub3").textContent = roleObj
-        ? `Подсвечена зона: ${roleObj.shortName}`
-        : "Рентген денег + чаты людей + ловушка";
-
-      // Step 4: IT-Market Stack
-      const s4 = document.getElementById("stepCard4");
       const stackReady = cartIds.length >= 2;
-      s4.classList.toggle("done", stackReady);
-      document.getElementById("stepStatus4").textContent = stackReady ? `✓ $${spent}K / $100K` : `$${spent}K / $100K`;
-      document.getElementById("stepSub4").textContent = cartIds.length > 0
+      s3.classList.toggle("done", stackReady);
+      document.getElementById("stepStatus3").textContent = stackReady ? `✓ $${spent}K / $100K` : `$${spent}K / $100K`;
+      document.getElementById("stepSub3").textContent = cartIds.length > 0
         ? `В стеке лотов: ${cartIds.length} (остаток $${BUDGET_MAX - spent}K)`
-        : "Купите 3–5 инструментов в связку";
+        : "Соберите общую корзину до $100K";
+
+      // Step 4: Force Majeure & Pitch
+      const s4 = document.getElementById("stepCard4");
+      if (teamState) {
+        s4.classList.toggle("done", teamState.phase === "solved");
+        if (teamState.phase === "crisis") {
+          document.getElementById("stepStatus4").textContent = "🚨 КРИЗИС!";
+          document.getElementById("stepSub4").textContent = "Нажмите, чтобы спасти кассу компании!";
+        } else if (teamState.phase === "failed") {
+          document.getElementById("stepStatus4").textContent = "💥 РЕСТАРТ";
+          document.getElementById("stepSub4").textContent = "Стек не выдержал — пересоберите заново!";
+        } else if (teamState.phase === "solved") {
+          document.getElementById("stepStatus4").textContent = "🏆 ПОБЕДА!";
+          document.getElementById("stepSub4").textContent = "Откройте карточку спикера для защиты";
+        } else {
+          document.getElementById("stepStatus4").textContent = `ПОПЫТКА #${teamState.attempt}`;
+          document.getElementById("stepSub4").textContent = teamState.phase === "ready"
+            ? "🟢 Стек запущен — ожидайте форс-мажор!"
+            : "Запустите систему, когда соберёте стек";
+        }
+      } else {
+        s4.classList.remove("done");
+        document.getElementById("stepStatus4").textContent = "КАССА 1М ₽";
+        document.getElementById("stepSub4").textContent = "Войдите в команду для раунда кризисов";
+      }
     }
 
     // --- Render 6 Overview Cards ---
@@ -672,7 +1676,7 @@
         <div class="dossier-banner" style="background:${c.color}; color:${c.textOnColor};">
           <div class="banner-left">
             <div style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; margin-bottom:8px; opacity:0.9;">
-              ${c.code} // ЛИМИТ НА СПАСЕНИЕ: $100K
+              ${c.code} // ЛИМИТ НА СПАСЕНИЕ: $100K // КАССА: 1 000 000 ₽
             </div>
             <div class="banner-title-row">
               <div class="banner-svg">${c.svgIcon}</div>
@@ -683,10 +1687,10 @@
           </div>
           <div style="display:flex; flex-direction:column; align-items:flex-start; gap:8px;">
             <button class="brutal-btn ${isPinned ? 'ink' : ''}" style="font-size:13px; padding:12px 18px;" onclick="pinCase('${c.id}')">
-              ${isPinned ? '✓ КЕЙС ЗАКРЕПЛЁН ЗА НАМИ' : '📌 ВЫБРАТЬ ЭТОТ КЕЙС'}
+              ${isPinned ? '✓ КЕЙС ЗАКРЕПЛЁН ЗА КОМАНДОЙ' : '📌 ВЫБРАТЬ ЭТОТ КЕЙС'}
             </button>
             <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; opacity:0.88;">
-              ${isPinned ? 'Привязан к вашей корзине $100K ↓' : 'Нажмите, если этот бизнес достался вашей команде'}
+              ${isPinned ? 'Синхронизирован с корзиной $100K ↓' : 'Нажмите, чтобы закрепить за всей командой'}
             </span>
           </div>
         </div>
@@ -738,7 +1742,7 @@
           </div>
 
           <div style="margin-top:22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-top:16px; border-top:2px dashed rgba(13,13,17,0.18);">
-            <div style="font-size:14.5px; font-weight:700;">Диагноз ясен? Закрепите компанию и переходите к закупке IT-системы на $100K!</div>
+            <div style="font-size:14.5px; font-weight:700;">Диагноз ясен? Закрепите компанию за командой и соберите защитный IT-стек на $100K!</div>
             <a href="#market" class="brutal-btn lime" onclick="pinCase('${c.id}', true)">🛒 Собрать решение для «${c.shortName}» →</a>
           </div>
         </div>
@@ -747,10 +1751,10 @@
 
     function selectCase(id, shouldScroll) {
       activeCaseId = id;
-      if (!isCaseConfirmed) {
+      if (!isCaseConfirmed && !teamCode) {
         pinnedCaseId = id;
       }
-      saveState();
+      saveLocalState();
       renderCasesOverview();
       renderDossier();
       updateBudgetUI();
@@ -760,18 +1764,47 @@
       }
     }
 
-    function pinCase(id, silent = false) {
+    async function pinCase(id, silent = false) {
+      if (teamCode && teamState) {
+        try {
+          const { data } = await apiCall("", {
+            method: "POST",
+            body: JSON.stringify({
+              action: "set_case",
+              teamCode,
+              memberName: memberName || "Участник",
+              caseId: id
+            })
+          });
+          if (!data.ok) {
+            showToast(data.error || "Нельзя сменить кейс сейчас");
+            return;
+          }
+          activeCaseId = id;
+          applyIncomingTeamState(data.team);
+          renderDossier();
+          if (!silent) {
+            const c = getCase(id);
+            showToast(`📌 Кейс «${c.shortName}» закреплён за всей командой!`, "var(--lime)", "var(--ink)");
+          }
+          return;
+        } catch (_) {
+          showToast("Ошибка связи с сервером команды");
+          return;
+        }
+      }
+
       pinnedCaseId = id;
       activeCaseId = id;
       isCaseConfirmed = true;
-      saveState();
+      saveLocalState();
       renderCasesOverview();
       renderDossier();
       updateBudgetUI();
       updateStepperUI();
       if (!silent) {
         const c = getCase(id);
-        showToast(`📌 Кейс «${c.shortName}» закреплён за вашей командой!`, "var(--lime)", "var(--ink)");
+        showToast(`📌 Кейс «${c.shortName}» выбран! Войдите в команду вверху, чтобы синхронизировать его с тиммейтами`, "var(--lime)", "var(--ink)");
       }
     }
 
@@ -791,7 +1824,30 @@
       renderMarket();
     }
 
-    function toggleLot(id) {
+    async function toggleLot(id) {
+      if (teamCode && teamState) {
+        try {
+          const { data } = await apiCall("", {
+            method: "POST",
+            body: JSON.stringify({
+              action: "toggle_lot",
+              teamCode,
+              memberName: memberName || "Участник",
+              lotId: id
+            })
+          });
+          if (!data.ok) {
+            showToast(data.error || "Не удалось обновить корзину команды");
+            return;
+          }
+          applyIncomingTeamState(data.team);
+          return;
+        } catch (_) {
+          showToast("Ошибка синхронизации с сервером");
+          return;
+        }
+      }
+
       const idx = cartIds.indexOf(id);
       const lot = window.MARKET_DATA.find(m => m.id === id);
       if (!lot) return;
@@ -806,15 +1862,38 @@
         }
         cartIds.push(id);
       }
-      saveState();
+      saveLocalState();
       renderMarket();
       updateBudgetUI();
       updateStepperUI();
     }
 
-    function clearCart() {
+    async function clearCart() {
+      if (teamCode && teamState) {
+        try {
+          const { data } = await apiCall("", {
+            method: "POST",
+            body: JSON.stringify({
+              action: "clear_cart",
+              teamCode,
+              memberName: memberName || "Участник"
+            })
+          });
+          if (!data.ok) {
+            showToast(data.error || "Не удалось очистить корзину");
+            return;
+          }
+          applyIncomingTeamState(data.team);
+          showToast("Общая корзина команды очищена — у вас снова $100K", "var(--ink)", "var(--lime)");
+          return;
+        } catch (_) {
+          showToast("Ошибка связи с сервером");
+          return;
+        }
+      }
+
       cartIds = [];
-      saveState();
+      saveLocalState();
       renderMarket();
       updateBudgetUI();
       updateStepperUI();
@@ -822,6 +1901,47 @@
     }
 
     function renderMarket() {
+      const lockNotice = document.getElementById("marketLockNotice");
+      const readyBtn = document.getElementById("marketReadyBtn");
+
+      const isLocked = teamState && (teamState.phase === "crisis" || teamState.phase === "failed" || teamState.phase === "solved");
+      if (lockNotice) {
+        if (teamState && teamState.phase === "crisis") {
+          lockNotice.innerHTML = `
+            <div class="market-locked-banner">
+              <div><strong>🚨 ИДЁТ ФОРС-МАЖОР!</strong> Закупка в IT-Маркете заблокирована — сражайтесь тем стеком, который уже запущен!</div>
+              <button class="brutal-btn pink" onclick="openCrisisModal()">Открыть экран кризиса</button>
+            </div>
+          `;
+        } else if (teamState && teamState.phase === "failed") {
+          lockNotice.innerHTML = `
+            <div class="market-locked-banner">
+              <div><strong>💥 ПОПЫТКА #${teamState.attempt} ПРОВАЛЕНА!</strong> Нажмите кнопку перезапуска, чтобы очистить стек и выбрать новые инструменты на $100K!</div>
+              <button class="brutal-btn lime" onclick="restartTeamAttempt()">↺ Начать заново и разблокировать Маркет</button>
+            </div>
+          `;
+        } else if (teamState && teamState.phase === "solved") {
+          lockNotice.innerHTML = `
+            <div class="market-locked-banner" style="background:#E6FFF5;">
+              <div><strong>🏆 КРИЗИС ОТБИТ!</strong> Ваш победный стек зафиксирован для выступления спикера.</div>
+              <button class="brutal-btn lime" onclick="openCrisisModal()">🎤 Карточка спикера</button>
+            </div>
+          `;
+        } else {
+          lockNotice.innerHTML = "";
+        }
+      }
+
+      if (readyBtn) {
+        if (!teamState) {
+          readyBtn.textContent = "👥 Войти в команду и запустить";
+        } else if (teamState.phase === "ready") {
+          readyBtn.textContent = "✓ Система запущена (изменить)";
+        } else {
+          readyBtn.textContent = "🚀 Запустить систему";
+        }
+      }
+
       const grid = document.getElementById("marketGrid");
       const items = window.MARKET_DATA.filter(m => marketFilter === "all" || m.category === marketFilter);
       grid.innerHTML = items.map(m => {
@@ -833,7 +1953,7 @@
           roleHint = `<div style="margin-bottom:12px;"><span class="my-zone-pill">💰 ВНИМАНИЕ ЭКОНОМИСТА: СЪЕДАЕТ 55% БЮДЖЕТА!</span></div>`;
         }
         return `
-          <div class="lot-card ${inCart ? 'in-cart' : ''}">
+          <div class="lot-card ${inCart ? 'in-cart' : ''}" style="${isLocked ? 'opacity:0.86;' : ''}">
             <div>
               <div class="lot-top">
                 <div class="lot-badges">
@@ -848,7 +1968,7 @@
               ${roleHint}
             </div>
             <button class="brutal-btn ${inCart ? 'ink' : 'lime'}" style="width:100%; padding:12px; font-size:13px;" onclick="toggleLot('${m.id}')">
-              ${inCart ? '✓ В НАШЕМ СТЕКЕ (УБРАТЬ)' : '+ ДОБАВИТЬ В СТЕК ($' + m.price + 'K)'}
+              ${inCart ? '✓ В СТЕКЕ КОМАНДЫ (УБРАТЬ)' : '+ ДОБАВИТЬ В СТЕК ($' + m.price + 'K)'}
             </button>
           </div>
         `;
@@ -860,9 +1980,10 @@
       const left = BUDGET_MAX - spent;
       const pinned = getCase(pinnedCaseId);
 
+      const teamPrefix = teamState ? `КОМАНДА #${teamState.code} • ` : "";
       document.getElementById("hudPinnedCase").textContent = isCaseConfirmed
-        ? `📌 КЕЙС КОМАНДЫ: ${pinned.num} • ${pinned.shortName.toUpperCase()}`
-        : `ВЫБРАН ДЛЯ ПРОСМОТРА: ${pinned.num} • ${pinned.shortName.toUpperCase()} (НЕ ЗАКРЕПЛЁН)`;
+        ? `📌 ${teamPrefix}КЕЙС: ${pinned.num} • ${pinned.shortName.toUpperCase()}`
+        : `${teamPrefix}ПРОСМОТР: ${pinned.num} • ${pinned.shortName.toUpperCase()} (НЕ ЗАКРЕПЛЁН)`;
       document.getElementById("budgetSpentLabel").textContent = `Потрачено: $${spent}K`;
       document.getElementById("budgetLeftLabel").textContent = `Остаток: $${left}K из $${BUDGET_MAX}K`;
 
@@ -871,9 +1992,25 @@
       bar.style.background = spent > 90 ? "var(--pink)" : (spent >= 70 ? "var(--amber)" : "var(--lime)");
 
       document.getElementById("headerStackBtn").textContent = `⚡ Стек ($${spent}K)`;
-      document.getElementById("dockCaseName").textContent = `${isCaseConfirmed ? '📌 ' : ''}${pinned.num} • ${pinned.shortName}`;
-      document.getElementById("dockBudgetText").textContent = `Бюджет: $${spent}K / $100K`;
-      document.getElementById("dockStackBtn").textContent = `⚡ Наш стек (${cartIds.length})`;
+      document.getElementById("dockCaseName").textContent = `${teamState ? '#' + teamState.code + ' • ' : ''}${pinned.num} ${pinned.shortName}`;
+
+      if (!teamState || teamState.phase !== "crisis") {
+        document.getElementById("dockBudgetText").textContent = `Стек: $${spent}K / $100K`;
+      }
+
+      const dockBtns = document.getElementById("dockRightBtns");
+      if (teamState && teamState.phase === "crisis") {
+        dockBtns.innerHTML = `<button class="brutal-btn pink" style="padding:8px 14px; font-size:12px;" onclick="openCrisisModal()">🚨 СПАСТИ КАССУ!</button>`;
+      } else if (teamState && teamState.phase === "failed") {
+        dockBtns.innerHTML = `<button class="brutal-btn lime" style="padding:8px 14px; font-size:12px;" onclick="restartTeamAttempt()">↺ Начать заново</button>`;
+      } else if (teamState && teamState.phase === "solved") {
+        dockBtns.innerHTML = `<button class="brutal-btn lime" style="padding:8px 14px; font-size:12px;" onclick="openCrisisModal()">🎤 Спикеру</button>`;
+      } else {
+        dockBtns.innerHTML = `
+          <a href="#market" class="brutal-btn" style="padding:8px 12px; font-size:12px;">🛒 Маркет</a>
+          <button class="brutal-btn lime" style="padding:8px 14px; font-size:12px;" onclick="openStackModal()" id="dockStackBtn">⚡ Наш стек (${cartIds.length})</button>
+        `;
+      }
     }
 
     // --- Team Stack Modal & Architecture Diagnostics ---
@@ -892,15 +2029,15 @@
         const hasSuperApp = items.some(i => i.id === "superapp");
 
         const notes = [];
-        if (hasSuperApp) notes.push("⚠️ Вы купили <strong>Своё Супер-Приложение ($55K)</strong> — приготовьтесь жёстко обосновать экономистам на питче, как заставите людей его скачать!");
-        if (!hasOpsOrData) notes.push("💸 В стеке только внешние клиентские фичи, но нет ни учёта (ERP), ни аналитики/ИИ — проверьте, не останется ли внутри бизнеса ручной хаос!");
-        if (!hasClient) notes.push("📱 Вы навели порядок внутри компании, но не взяли ни одного инструмента для удобства самих клиентов.");
+        if (hasSuperApp) notes.push("⚠️ Вы купили <strong>Своё Супер-Приложение ($55K)</strong> — убедитесь, что оно не сожрало бюджет на базовый учёт и работу с людьми!");
+        if (!hasOpsOrData) notes.push("💸 В стеке только внешние клиентские фичи, но нет ни учёта (ERP/Эскроу), ни аналитики/ИИ — при ударе форс-мажора внутри бизнеса может остаться ручной хаос!");
+        if (!hasClient) notes.push("📱 Вы навели порядок внутри компании, но не взяли ни одного инструмента для быстрого контакта с самими клиентами.");
         if (hasPeople) notes.push("🛡 Круто! Лот <strong>«Психология внедрения» ($15K)</strong> защищает вашу команду от саботажа и бунта сотрудников!");
-        else notes.push("🧠 Подумайте как психологи: не устроят ли уставшие сотрудники саботаж новой системы без обучения (#08 за $15K)?");
+        else notes.push("🧠 Подумайте как психологи: если в вашем кейсе выгоревшие сотрудники или консервативные специалисты — не устроят ли они бунт без лота #08 ($15K)?");
 
         diagHtml = `
           <div style="background:#FFF9DB; border:2px solid var(--ink); border-radius:14px; padding:14px 16px; margin-top:14px;">
-            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; margin-bottom:6px;">🔍 АВТО-ПРОВЕРКА АРХИТЕКТУРЫ:</div>
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; margin-bottom:6px;">🔍 АВТО-ПРОВЕРКА АРХИТЕКТУРЫ ПЕРЕД КРИЗИСОМ:</div>
             <ul style="padding-left:18px; font-size:13.5px; display:grid; gap:6px;">
               ${notes.map(n => `<li>${n}</li>`).join("")}
             </ul>
@@ -908,6 +2045,7 @@
         `;
       }
 
+      const canEdit = !teamState || teamState.phase === "building" || teamState.phase === "ready";
       const listHtml = items.map(i => `
         <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:var(--bg); border:2px solid var(--ink); border-radius:10px; margin-bottom:8px;">
           <div>
@@ -916,27 +2054,15 @@
           </div>
           <div style="display:flex; align-items:center; gap:10px;">
             <strong style="font-family:'Unbounded',sans-serif; font-size:15px;">$${i.price}K</strong>
-            <button class="brutal-btn" style="padding:4px 9px; font-size:11px;" onclick="toggleLot('${i.id}'); openStackModal();">✕</button>
+            ${canEdit ? `<button class="brutal-btn" style="padding:4px 9px; font-size:11px;" onclick="toggleLot('${i.id}').then(() => openStackModal())">✕</button>` : ""}
           </div>
         </div>
       `).join("");
 
-      const pitchHintHtml = `
-        <div style="background:var(--bg); border:2px solid var(--ink); border-radius:14px; padding:13px 15px; margin-top:14px; font-size:12.5px;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; margin-bottom:6px;">🎤 ПЛАН ВАШЕГО 2-МИНУТНОГО ПИТЧА:</div>
-          <div style="display:grid; gap:4px; color:var(--ink-soft);">
-            <div><strong>1. Диагноз (25 сек):</strong> главная дыра в деньгах + боль людей</div>
-            <div><strong>2. IT-Связка (45 сек):</strong> цепочка купленных лотов А ➔ Б ➔ В</div>
-            <div><strong>3. Чёрный лебедь (25 сек):</strong> как отбили кризис из Раунда 2</div>
-            <div><strong>4. Итог (25 сек):</strong> окупаемость для бизнеса и польза людям</div>
-          </div>
-        </div>
-      `;
-
       document.getElementById("stackModalBody").innerHTML = `
         <div style="padding:14px 16px; border-radius:14px; border:2px solid var(--ink); background:${pinned.color}; color:${pinned.textOnColor}; margin-bottom:16px;">
           <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800;">
-            ${isCaseConfirmed ? '📌 СПАСАЕМ КОМПАНИЮ:' : '⚠️ КЕЙС ПОКА НЕ ЗАКРЕПЛЁН (ТЕКУЩИЙ ПРОСМОТР):'}
+            ${teamState ? `КОМАНДА «${escapeHtml(teamState.name.toUpperCase())}» (#${teamState.code}) • ПОПЫТКА #${teamState.attempt}` : 'ЛОКАЛЬНЫЙ ПРОСМОТР (БЕЗ КОМАНДЫ)'}
           </div>
           <div style="font-family:'Unbounded',sans-serif; font-size:19px; font-weight:900;">${pinned.title}</div>
         </div>
@@ -948,13 +2074,19 @@
 
         ${listHtml}
         ${diagHtml}
-        ${pitchHintHtml}
 
-        ${items.length > 0 ? `
-          <button class="brutal-btn lime" style="width:100%; margin-top:16px; padding:13px; font-size:13px;" onclick="copyStackSummary()">
-            📋 Скопировать шпаргалку стека для питча
-          </button>
-        ` : ''}
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+          ${items.length > 0 && (!teamState || teamState.phase === "building") ? `
+            <button class="brutal-btn lime" style="flex:1; padding:13px; font-size:13px;" onclick="closeStackModal(); toggleTeamReady(true);">
+              🚀 Запустить систему (мы готовы к проверке!)
+            </button>
+          ` : ""}
+          ${items.length > 0 ? `
+            <button class="brutal-btn" style="padding:13px; font-size:13px;" onclick="copyStackSummary()">
+              📋 Скопировать стек
+            </button>
+          ` : ""}
+        </div>
       `;
       document.getElementById("stackModal").classList.add("open");
     }
@@ -968,24 +2100,381 @@
       const items = cartIds.map(id => window.MARKET_DATA.find(m => m.id === id)).filter(Boolean);
       const spent = getSpent();
       const text = [
-        `БИЗНЕС.РЕБУТ — Решение команды`,
+        `БИЗНЕС.РЕБУТ — Решение команды ${teamState ? `«${teamState.name}» (#${teamState.code})` : ""}`,
         `Кейс: ${pinned.title}`,
         `Купленный IT-стек ($${spent}K из $100K):`,
         ...items.map(i => `• #${i.num} ${i.name} ($${i.price}K)`),
-        `Резерв бюджета: $${BUDGET_MAX - spent}K`,
-        ``,
-        `План питча (2 мин):`,
-        `1) Диагноз (25с) -> 2) Цепочка IT-связки (45с) -> 3) Ответ Чёрному лебедю (25с) -> 4) Деньги и Люди (25с)`
+        `Резерв бюджета: $${BUDGET_MAX - spent}K`
       ].join("\n");
       navigator.clipboard.writeText(text).then(() => {
         showToast("✓ Шпаргалка скопирована в буфер обмена!", "var(--lime)", "var(--ink)");
       }).catch(() => {});
     }
 
+    // =========================================================
+    // CLOSED ROOT COMMAND CENTER (HOST / PROFESSOR ONLY)
+    // =========================================================
+    function openRootModal() {
+      document.getElementById("rootModal").classList.add("open");
+      if (rootPin) {
+        fetchRootDashboard(true);
+      } else {
+        renderRootLoginForm();
+      }
+    }
+
+    function closeRootModal() {
+      document.getElementById("rootModal").classList.remove("open");
+    }
+
+    function renderRootLoginForm(errMsg = "") {
+      document.getElementById("rootSyncIndicator").textContent = "ТРЕБУЕТСЯ АВТОРИЗАЦИЯ";
+      document.getElementById("rootModalBody").innerHTML = `
+        <form onsubmit="submitRootPin(event)" style="max-width:420px; margin:20px auto; display:grid; gap:12px; text-align:center;">
+          <div style="font-size:36px;">👑</div>
+          <h3 style="font-family:'Unbounded',sans-serif; font-size:20px;">Закрытый доступ ведущего</h3>
+          <p style="font-size:13.5px; color:var(--ink-soft);">
+            Управление форс-мажорами в реальном времени, рентген команд и секретные объяснения ответов (недоступны студентам).
+          </p>
+          ${errMsg ? `<div style="background:#FFF0F4; border:2px solid var(--pink); color:var(--pink); padding:9px 12px; border-radius:10px; font-weight:700; font-size:13px;">${escapeHtml(errMsg)}</div>` : ""}
+          <input id="inpRootPin" type="password" class="brutal-input" placeholder="Введите Root PIN" style="text-align:center; font-family:'JetBrains Mono',monospace; font-size:18px;" required autofocus />
+          <button type="submit" class="brutal-btn lime" style="padding:13px; font-size:14px;">🔓 Войти в Root-пульт</button>
+        </form>
+      `;
+    }
+
+    async function submitRootPin(e) {
+      e.preventDefault();
+      const val = document.getElementById("inpRootPin").value.trim();
+      if (!val) return;
+      rootPin = val;
+      await fetchRootDashboard(true);
+    }
+
+    async function fetchRootDashboard(showLoading = false) {
+      if (!rootPin) return;
+      const body = document.getElementById("rootModalBody");
+      if (showLoading && !rootData) {
+        body.innerHTML = `<div style="padding:24px; text-align:center; font-weight:700;">Загрузка закрытых данных сервера...</div>`;
+      }
+      try {
+        const { status, data } = await apiCall("?action=root_dashboard", {
+          headers: { "X-Root-Pin": rootPin }
+        });
+        if (status === 401 || !data.ok) {
+          rootPin = "";
+          rootData = null;
+          sessionStorage.removeItem("bi_root_pin");
+          renderRootLoginForm(data.error || "Неверный Root PIN");
+          return;
+        }
+        sessionStorage.setItem("bi_root_pin", rootPin);
+        rootData = data;
+        document.getElementById("rootSyncIndicator").textContent =
+          `🟢 LIVE • КОМАНД: ${(data.teams || []).length} • ${new Date().toLocaleTimeString("ru-RU")}`;
+        renderRootDashboard();
+      } catch (_) {
+        document.getElementById("rootSyncIndicator").textContent = "⚠️ ОШИБКА СВЯЗИ";
+      }
+    }
+
+    // Auto-refresh Root dashboard every 2.2s while modal is open
+    setInterval(() => {
+      const modal = document.getElementById("rootModal");
+      if (modal && modal.classList.contains("open") && rootPin) {
+        fetchRootDashboard(false);
+      }
+    }, 2200);
+
+    function setRootTab(tab) {
+      rootActiveTab = tab;
+      renderRootDashboard();
+    }
+
+    function setRootCatalogCase(cId) {
+      rootCatalogCase = cId;
+      renderRootDashboard();
+    }
+
+    function toggleRootSecretCard(teamCodeKey) {
+      if (openRootSecrets.has(teamCodeKey)) openRootSecrets.delete(teamCodeKey);
+      else openRootSecrets.add(teamCodeKey);
+      renderRootDashboard();
+    }
+
+    function renderRootDashboard() {
+      const body = document.getElementById("rootModalBody");
+      if (!body || !rootData) return;
+
+      const teams = rootData.teams || [];
+      const tabsHtml = `
+        <div class="root-tabs">
+          <button class="brutal-btn ${rootActiveTab === 'teams' ? 'lime' : ''}" onclick="setRootTab('teams')">
+            📡 Живые команды (${teams.length})
+          </button>
+          <button class="brutal-btn ${rootActiveTab === 'catalog' ? 'lime' : ''}" onclick="setRootTab('catalog')">
+            🔒 Закрытая база объяснений (6 кейсов × 3 кризиса)
+          </button>
+          <button class="brutal-btn" style="margin-left:auto;" onclick="rootLogout()">Выйти из Root</button>
+        </div>
+      `;
+
+      if (rootActiveTab === "catalog") {
+        const casePills = Object.values(rootData.casesMeta || {}).map(cm => `
+          <button class="filter-chip ${rootCatalogCase === cm.id ? 'active' : ''}" onclick="setRootCatalogCase('${cm.id}')">
+            ${cm.num} • ${escapeHtml(cm.title)}
+          </button>
+        `).join("");
+
+        const cm = (rootData.casesMeta || {})[rootCatalogCase];
+        const crises = ((rootData.catalog || {})[rootCatalogCase]) || [];
+
+        const crisesCards = crises.map(cr => {
+          const rightOpt = (cr.options || []).find(o => o.id === cr.correctOption);
+          return `
+            <div class="root-secret-box" style="background:var(--paper); margin-bottom:14px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <strong style="font-family:'Unbounded',sans-serif; font-size:16px;">
+                  Кризис #${cr.num}: ${escapeHtml(cr.title)}
+                </strong>
+                <span class="loss-pill">Утечка: -${cr.drainPerSec.toLocaleString("ru-RU")} ₽/сек</span>
+              </div>
+              <div style="font-size:13px; color:var(--ink-soft); background:var(--bg); padding:10px 12px; border-radius:8px; border:1.5px solid var(--ink);">
+                <strong>Легенда для игроков:</strong> ${escapeHtml(cr.story)}
+              </div>
+              <div><strong>🔴 Почему терялись деньги (корень проблемы):</strong> ${escapeHtml(cr.rootSecret.whyMoneyLost)}</div>
+              <div><strong>🛠 Обязательные лоты в стеке ($100K):</strong> <span class="inline-ui-tag">${escapeHtml(cr.rootSecret.requiredLotsHuman)}</span></div>
+              <div><strong>✅ Правильный антикризисный ход (${cr.correctOption}):</strong> ${escapeHtml(rightOpt ? rightOpt.text : cr.rootSecret.howSolved)}</div>
+              <div><strong>🧠 ПОЧЕМУ это сработало (что студент ОБЯЗАН сказать у доски):</strong> ${escapeHtml(cr.rootSecret.whyItWorked)}</div>
+              <div style="background:#FFF9DB; border:1.5px solid var(--ink); border-radius:8px; padding:10px 12px;">
+                <div><strong>🎯 Каверзный вопрос спикеру (на проверку угадывания):</strong> ${escapeHtml(cr.rootSecret.gotchaQuestion)}</div>
+                <div style="margin-top:4px; color:var(--ink-soft);"><strong>Эталонный ответ:</strong> ${escapeHtml(cr.rootSecret.gotchaAnswer)}</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        body.innerHTML = `
+          ${tabsHtml}
+          <div class="filter-row" style="margin-bottom:12px;">${casePills}</div>
+          ${cm ? `
+            <div style="background:var(--ink); color:#fff; border-radius:12px; padding:14px 16px; margin-bottom:16px;">
+              <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--lime); font-weight:800;">ЭТАЛОННАЯ СБОРКА КЕЙСА НА $100K:</div>
+              <div style="font-size:14px; margin-top:4px;">${escapeHtml(cm.goldenNote)}</div>
+            </div>
+          ` : ""}
+          ${crisesCards}
+        `;
+        return;
+      }
+
+      // TAB 1: LIVE TEAMS CONTROL
+      const massBar = `
+        <div style="background:var(--ink); color:#fff; border-radius:14px; padding:14px 18px; margin-bottom:18px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <div style="font-family:'Unbounded',sans-serif; font-size:15px;">⚡ Массовый удар форс-мажором</div>
+            <div style="font-size:12px; color:rgba(255,255,255,0.75);">Каждой команде прилетит кризис именно по её выбранному бизнесу!</div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="brutal-btn pink" onclick="rootTriggerCrisis('ALL', 'random')">🚨 Закинуть ВСЕМ командам</button>
+            <button class="brutal-btn lime" onclick="rootTriggerCrisis('READY', 'random')">🎯 Только готовым (🟢)</button>
+            <button class="brutal-btn" onclick="rootClearAllTeams()">🗑 Сбросить все комнаты</button>
+          </div>
+        </div>
+      `;
+
+      if (teams.length === 0) {
+        body.innerHTML = `
+          ${tabsHtml}
+          ${massBar}
+          <div style="padding:36px 20px; text-align:center; background:var(--bg); border:2px dashed var(--ink); border-radius:16px;">
+            <div style="font-size:32px; margin-bottom:8px;">📡</div>
+            <h4 style="font-family:'Unbounded',sans-serif; font-size:17px;">Ожидаем подключения команд</h4>
+            <p style="font-size:13.5px; color:var(--ink-soft); margin-top:4px;">
+              Как только студенты создадут команды на телефонах, их карточки, корзины $100K и кнопки запуска кризисов появятся здесь автоматически!
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      const cardsHtml = teams.map(t => {
+        const cash = computeCurrentTeamCash(t);
+        let phaseText = "🛠 Собирают стек";
+        let pClass = "phase-building";
+        if (t.phase === "ready") { phaseText = "🟢 Готовы!"; pClass = "phase-ready"; }
+        else if (t.phase === "crisis") { phaseText = "🚨 В КРИЗИСЕ"; pClass = "phase-crisis"; }
+        else if (t.phase === "failed") { phaseText = "💥 Крах (ждут рестарт)"; pClass = "phase-failed"; }
+        else if (t.phase === "solved") { phaseText = "🏆 ПОБЕДА!"; pClass = "phase-solved"; }
+
+        const membersStr = (t.members || []).map(m => `${getRoleEmoji(m.role)} ${escapeHtml(m.name)}`).join(", ") || "Нет участников";
+        const lotsStr = (t.cartIds || []).map(id => (rootData.lotNames || {})[id] || id).join(" • ") || "Корзина пуста ($0K)";
+
+        const readinessRows = (t.crisesReadiness || []).map(cr => `
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding:4px 0; border-bottom:1px dashed rgba(13,13,17,0.14);">
+            <span>
+              ${cr.stackPasses ? '✅' : '❌'} <strong>Кр.${cr.num}:</strong> ${escapeHtml(cr.title)}
+              <span style="color:var(--ink-muted);">[нужны: ${escapeHtml(cr.requiredLotsHuman)}]</span>
+            </span>
+            <button class="brutal-btn ${t.phase === 'crisis' ? '' : 'pink'}" style="padding:4px 9px; font-size:11px; flex-shrink:0;" onclick="rootTriggerCrisis('${escapeHtml(t.code)}', '${escapeHtml(cr.id)}')">
+              ⚡ Удар Кр.${cr.num}
+            </button>
+          </div>
+        `).join("");
+
+        const isSecretOpen = openRootSecrets.has(t.code);
+        const sec = t.lastCrisisSecret;
+
+        return `
+          <div class="root-team-card">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800;">
+                  #${escapeHtml(t.code)} • ПОПЫТКА #${t.attempt} • ИСТОРИЯ: ${(t.history || []).length}
+                </div>
+                <h4 style="font-family:'Unbounded',sans-serif; font-size:18px;">${escapeHtml(t.name)}</h4>
+              </div>
+              <span class="phase-badge ${pClass}">${phaseText}</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; background:var(--paper); border:2px solid var(--ink); border-radius:10px; padding:8px 12px; font-size:13px;">
+              <span><strong>${escapeHtml(t.caseMeta ? t.caseMeta.title : t.caseId)}</strong></span>
+              <strong style="font-family:'Unbounded',sans-serif; color:${t.phase === 'crisis' || cash === 0 ? 'var(--pink)' : 'var(--ink)'};">
+                Касса: ${formatRub(cash)}
+              </strong>
+            </div>
+
+            <div style="font-size:12.5px;">
+              <div><strong>👥 Состав:</strong> ${membersStr}</div>
+              <div style="margin-top:4px;"><strong>🛒 Стек ($${t.spentBudget}K / $100K):</strong> ${escapeHtml(lotsStr)}</div>
+            </div>
+
+            <div class="root-readiness-list">
+              <div style="font-family:'JetBrains Mono',monospace; font-size:10.5px; font-weight:800; color:var(--ink-muted);">
+                РЕНТГЕН ГОТОВНОСТИ СТЕКА К 3 КРИЗИСАМ КЕЙСА + ТОЧЕЧНЫЙ ЗАПУСК:
+              </div>
+              ${readinessRows}
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="brutal-btn pink" style="flex:1; padding:9px 12px; font-size:12px;" onclick="rootTriggerCrisis('${escapeHtml(t.code)}', 'random')">
+                🎲 Закинуть случайный форс-мажор
+              </button>
+              <button class="brutal-btn" style="padding:9px 11px; font-size:11.5px;" onclick="rootResetTeam('${escapeHtml(t.code)}')" title="Принудительно вернуть команду на сборку новой попытки">
+                ↺ Рестарт
+              </button>
+              <button class="brutal-btn" style="padding:9px 11px; font-size:11.5px;" onclick="rootDeleteTeam('${escapeHtml(t.code)}')" title="Удалить комнату">
+                ✕
+              </button>
+            </div>
+
+            ${sec ? `
+              <div>
+                <button class="brutal-btn ${isSecretOpen ? 'ink' : ''}" style="width:100%; padding:8px 12px; font-size:11.5px;" onclick="toggleRootSecretCard('${escapeHtml(t.code)}')">
+                  🔒 ${isSecretOpen ? 'Скрыть объяснение последнего кризиса ▲' : 'Показать закрытое объяснение для защиты спикера ▼'}
+                </button>
+                ${isSecretOpen ? `
+                  <div class="root-secret-box" style="margin-top:8px;">
+                    <div><strong>Кризис команды:</strong> ${escapeHtml(sec.title)}</div>
+                    <div><strong>🔴 Почему сгорали деньги:</strong> ${escapeHtml(sec.whyMoneyLost)}</div>
+                    <div><strong>🛠 Нужные лоты:</strong> ${escapeHtml(sec.requiredLotsHuman)}</div>
+                    <div><strong>✅ Верный ход (${sec.correctOption}):</strong> ${escapeHtml(sec.correctOptionText)}</div>
+                    <div><strong>🧠 ПОЧЕМУ сработало:</strong> ${escapeHtml(sec.whyItWorked)}</div>
+                    <div style="background:#FFFFFF; border:1.5px solid var(--ink); border-radius:8px; padding:8px 10px;">
+                      <div><strong>🎯 Вопрос спикеру:</strong> ${escapeHtml(sec.gotchaQuestion)}</div>
+                      <div style="margin-top:3px; color:var(--ink-soft);"><strong>Ответ:</strong> ${escapeHtml(sec.gotchaAnswer)}</div>
+                    </div>
+                  </div>
+                ` : ""}
+              </div>
+            ` : ""}
+          </div>
+        `;
+      }).join("");
+
+      body.innerHTML = `
+        ${tabsHtml}
+        ${massBar}
+        <div class="root-teams-grid">${cardsHtml}</div>
+      `;
+    }
+
+    function rootLogout() {
+      rootPin = "";
+      rootData = null;
+      sessionStorage.removeItem("bi_root_pin");
+      renderRootLoginForm();
+    }
+
+    async function rootTriggerCrisis(targetCode, crisisId = "random") {
+      if (!rootPin) return;
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          headers: { "X-Root-Pin": rootPin },
+          body: JSON.stringify({
+            action: "root_trigger_crisis",
+            teamCode: targetCode,
+            crisisId
+          })
+        });
+        if (!data.ok) {
+          showToast(data.error || "Ошибка запуска форс-мажора");
+          return;
+        }
+        if (targetCode === "ALL" || targetCode === "READY") {
+          showToast(`🚨 Форс-мажор отправлен командам (${data.hitCount})!`, "var(--pink)", "#FFFFFF");
+        } else {
+          showToast(`🚨 Удар по #${targetCode}: ${data.triggeredCrisis.title}`, "var(--pink)", "#FFFFFF");
+        }
+        fetchRootDashboard(false);
+      } catch (_) {
+        showToast("Ошибка связи с сервером");
+      }
+    }
+
+    async function rootResetTeam(code) {
+      if (!rootPin) return;
+      try {
+        await apiCall("", {
+          method: "POST",
+          headers: { "X-Root-Pin": rootPin },
+          body: JSON.stringify({ action: "root_reset_team", teamCode: code })
+        });
+        showToast(`↺ Команда #${code} отправлена на новую попытку`, "var(--lime)", "var(--ink)");
+        fetchRootDashboard(false);
+      } catch (_) {}
+    }
+
+    async function rootDeleteTeam(code) {
+      if (!rootPin || !confirm(`Удалить комнату команды #${code}?`)) return;
+      try {
+        await apiCall("", {
+          method: "POST",
+          headers: { "X-Root-Pin": rootPin },
+          body: JSON.stringify({ action: "root_delete_team", teamCode: code })
+        });
+        fetchRootDashboard(false);
+      } catch (_) {}
+    }
+
+    async function rootClearAllTeams() {
+      if (!rootPin || !confirm("Удалить ВСЕ созданные комнаты команд перед новой парой?")) return;
+      try {
+        const { data } = await apiCall("", {
+          method: "POST",
+          headers: { "X-Root-Pin": rootPin },
+          body: JSON.stringify({ action: "root_clear_all" })
+        });
+        showToast(`🗑 Очищено комнат: ${data.deleted || 0}`, "var(--ink)", "var(--lime)");
+        fetchRootDashboard(false);
+      } catch (_) {}
+    }
+
     // --- QR Code Modal ---
     function openQRModal() {
       const defaultUrl = window.location.href.startsWith("http")
-        ? window.location.href
+        ? window.location.href.split("?")[0]
         : "https://maximgofman-cmd.github.io/bi-reboot/";
       const input = document.getElementById("qrUrlInput");
       input.value = defaultUrl;
@@ -1002,12 +2491,20 @@
 
     // Init
     applyOnboardingCollapseUI();
+    renderTeamHub();
     renderRoles();
     renderCasesOverview();
     renderDossier();
     renderMarket();
     updateBudgetUI();
     updateStepperUI();
+
+    if (teamCode) {
+      pollTeamState();
+    }
+    if (new URLSearchParams(window.location.search).get("root") === "1") {
+      openRootModal();
+    }
   </script>
 </body>
 </html>
