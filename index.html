@@ -30,12 +30,21 @@
         <span class="logo-text">CASE HUB</span>
       </a>
       <nav class="header-nav">
+        <a href="#guide" class="brutal-btn">🗺 Правила и роли</a>
         <a href="#cases" class="brutal-btn">📂 Кейсы</a>
         <a href="#market" class="brutal-btn">🛒 Маркет</a>
         <button class="brutal-btn" onclick="openQRModal()" title="Показать QR-код на экран">📲 QR</button>
         <button class="brutal-btn lime" onclick="openStackModal()" id="headerStackBtn">⚡ Стек ($0K)</button>
       </nav>
     </div>
+    <!-- Mobile Quick Jump Bar -->
+    <nav class="mobile-quick-nav" aria-label="Быстрая навигация">
+      <a href="#guide" class="quick-nav-pill">🗺 Как играть</a>
+      <a href="#rolesBlock" class="quick-nav-pill">🦸 4 Роли</a>
+      <a href="#cases" class="quick-nav-pill">📂 Кейсы (6)</a>
+      <a href="#dossierSection" class="quick-nav-pill">🔎 Досье</a>
+      <a href="#market" class="quick-nav-pill accent">🛒 Маркет $100K</a>
+    </nav>
   </header>
 
   <main class="container">
@@ -44,7 +53,7 @@
     <section class="hero-poster">
       <div class="hero-grid">
         <div>
-          <span class="poster-kicker">⚡ ХАБ УЧАСТНИКА • БИЗНЕС-ИНФОРМАТИКА</span>
+          <span class="poster-kicker">⚡ ХАБ УЧАСТНИКА • 0% КОДА • БИЗНЕС-ИНФОРМАТИКА</span>
           <h1 class="hero-title">
             РАСКОПАЙ БОЛЬ.<br>
             СОБЕРИ <span class="highlight-box">IT-СИСТЕМУ</span>.<br>
@@ -59,36 +68,210 @@
             <span class="sticker-pill">⚙️ Процессы AS-IS</span>
             <span class="sticker-pill">🛒 Лимит $100K</span>
           </div>
+          <div class="hero-cta-row">
+            <a href="#guide" class="brutal-btn">🗺 Как играть и роли (30 сек) ↓</a>
+            <a href="#cases" class="brutal-btn lime">📂 Перейти к выбору кейса →</a>
+          </div>
         </div>
 
         <div class="hero-mission-card">
-          <h3>🎯 КАК РАБОТАТЬ С САЙТОМ</h3>
+          <h3>🎯 КУДА НАЖИМАТЬ НА САЙТЕ</h3>
           <ul class="mission-steps">
             <li>
               <span class="step-num">01</span>
-              <div><strong>Выберите свой кейс</strong> ниже и нажмите «Закрепить за командой».</div>
+              <div><strong>Нажмите на свою роль</strong> в блоке ролей ниже — сайт подсветит ваши зоны в досье.</div>
             </li>
             <li>
               <span class="step-num">02</span>
-              <div><strong>Изучите досье:</strong> экономисты ищут утечки маржи, психологи читают чаты клиентов и персонала.</div>
+              <div><strong>Откройте свой бизнес</strong> из 6 карточек и нажмите <span class="inline-ui-tag">📌 ВЫБРАТЬ ЭТОТ КЕЙС</span>.</div>
             </li>
             <li>
               <span class="step-num">03</span>
-              <div><strong>Соберите корзину</strong> в IT-Маркете до <strong>$100K</strong> и проверьте баланс своего стека!</div>
+              <div><strong>Раскопайте 3 зоны досье:</strong> деньги, чаты людей и точку разрыва процесса + ловушку.</div>
+            </li>
+            <li>
+              <span class="step-num">04</span>
+              <div><strong>Соберите стек до $100K</strong> в Маркете и проверьте сборку кнопкой <span class="inline-ui-tag">⚡ НАШ СТЕК</span>.</div>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- 6 CASES OVERVIEW GRID -->
-    <section id="cases" style="scroll-margin-top: 80px;">
+    <!-- LIVE INTERACTIVE 4-STEP PLAYER TRACKER -->
+    <nav class="player-stepper" aria-label="Маршрут игрока">
+      <a href="#rolesBlock" class="stepper-card" id="stepCard1">
+        <div class="stepper-top">
+          <span class="stepper-num">ШАГ 01</span>
+          <span class="stepper-status" id="stepStatus1">ОЖИДАЕТ</span>
+        </div>
+        <div class="stepper-title">Роль в команде</div>
+        <div class="stepper-sub" id="stepSub1">Выберите свою суперсилу из 4 ролей ↓</div>
+      </a>
+
+      <a href="#cases" class="stepper-card" id="stepCard2">
+        <div class="stepper-top">
+          <span class="stepper-num">ШАГ 02</span>
+          <span class="stepper-status" id="stepStatus2">ОЖИДАЕТ</span>
+        </div>
+        <div class="stepper-title">Кейс компании</div>
+        <div class="stepper-sub" id="stepSub2">Откройте карточку и нажмите «📌 Выбрать»</div>
+      </a>
+
+      <a href="#dossierSection" class="stepper-card" id="stepCard3">
+        <div class="stepper-top">
+          <span class="stepper-num">ШАГ 03</span>
+          <span class="stepper-status" id="stepStatus3">РАЗБОР</span>
+        </div>
+        <div class="stepper-title">Диагноз по досье</div>
+        <div class="stepper-sub" id="stepSub3">Рентген денег + чаты людей + ловушка</div>
+      </a>
+
+      <a href="#market" class="stepper-card" id="stepCard4">
+        <div class="stepper-top">
+          <span class="stepper-num">ШАГ 04</span>
+          <span class="stepper-status" id="stepStatus4">$0K / $100K</span>
+        </div>
+        <div class="stepper-title">Сборка IT-стека</div>
+        <div class="stepper-sub" id="stepSub4">Купите 3–5 инструментов в связку</div>
+      </a>
+    </nav>
+
+    <!-- ONBOARDING SECTION: ROUNDS ROADMAP & 4 TEAM ROLES -->
+    <section id="guide" class="onboarding-section">
       <div class="section-head">
         <div>
-          <span class="poster-kicker" style="margin-bottom:8px;">📂 ВЫБОР КЛИЕНТА • 6 КОМПАНИЙ</span>
+          <span class="poster-kicker" style="margin-bottom:8px; background:var(--cobalt); color:#fff;">🗺 ОНБОРДИНГ УЧАСТНИКА • ПРАВИЛА ПАРЫ</span>
+          <h2 class="section-title">Как устроена игра и кто за что отвечает</h2>
+        </div>
+        <button class="brutal-btn" id="toggleGuideBtn" onclick="toggleOnboarding()">Свернуть правила ▲</button>
+      </div>
+
+      <div class="onboarding-shell" id="onboardingShell">
+        <div class="onboarding-collapsible">
+
+          <!-- 4 ROUNDS TIMELINE -->
+          <div class="onboarding-block-head">
+            <h3 class="onboarding-subhead">⏱ Маршрут мини-хакатона: 4 этапа игры</h3>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--ink-soft);">ТАЙМЕРЫ И СОБЫТИЯ — НА ЭКРАНЕ ВЕДУЩЕГО</span>
+          </div>
+
+          <div class="rounds-grid">
+            <article class="round-card">
+              <div>
+                <div class="round-top">
+                  <span class="round-tag" style="background:var(--violet);">ЭТАП 01 • СТАРТ</span>
+                  <span class="round-time">5 МИН</span>
+                </div>
+                <h4>Сбор штаба и выбор кейса</h4>
+                <p>Объединяемся в команды по 4–6 человек, придумываем дерзкое название агентства, распределяем 4 роли и получаем бизнес в кризисе.</p>
+              </div>
+              <div class="round-action-tip">
+                <strong>👉 Что жать на сайте:</strong>
+                Кликните свою карточку роли ниже и закрепите ваш бизнес кнопкой <b>«📌 Выбрать этот кейс»</b>.
+              </div>
+            </article>
+
+            <article class="round-card">
+              <div>
+                <div class="round-top">
+                  <span class="round-tag" style="background:var(--lime);">РАУНД 1 • ЯДРО</span>
+                  <span class="round-time">20 МИН</span>
+                </div>
+                <h4>Диагноз и закупка на $100K</h4>
+                <p>Находим корень проблемы в деньгах и психологии людей. Закупаем 3–5 инструментов так, чтобы они работали в единой цепочке <b>А ➔ Б ➔ В</b>.</p>
+              </div>
+              <div class="round-action-tip">
+                <strong>👉 Что жать на сайте:</strong>
+                Изучите <b>🔎 Досье</b> компании и наберите корзину в <b>🛒 IT-Маркете</b> строго в пределах <b>$100K</b>.
+              </div>
+            </article>
+
+            <article class="round-card">
+              <div>
+                <div class="round-top">
+                  <span class="round-tag" style="background:var(--pink); color:#fff;">РАУНД 2 • ШОК</span>
+                  <span class="round-time">12 МИН</span>
+                </div>
+                <h4>«Чёрный лебедь» (Форс-мажор)</h4>
+                <p>Внимание на проектор! Ведущий запускает рулетку внезапного кризиса — команде нужно на ходу проверить устойчивость решения и адаптировать план.</p>
+              </div>
+              <div class="round-action-tip">
+                <strong>👉 Что жать на сайте:</strong>
+                Откройте <b>«⚡ Наш стек»</b> — проверьте диагностику архитектуры и при необходимости пересоберите корзину.
+              </div>
+            </article>
+
+            <article class="round-card">
+              <div>
+                <div class="round-top">
+                  <span class="round-tag" style="background:var(--amber);">ФИНАЛ • ЗАЩИТА</span>
+                  <span class="round-time">2 МИН + 1 МИН</span>
+                </div>
+                <h4>Битва питчей (до 20 баллов)</h4>
+                <p>Яркая защита проекта у экрана за 2 минуты + 1 каверзный вопрос из зала. Оцениваются: <b>Экономика (5) + Люди (5) + IT-связка (5) + Кризис (5)</b>.</p>
+              </div>
+              <div class="round-action-tip">
+                <strong>👉 Что жать на сайте:</strong>
+                В окне <b>«⚡ Наш стек»</b> скопируйте готовую шпаргалку решения для выступления спикера.
+              </div>
+            </article>
+          </div>
+
+          <!-- 4 INTERACTIVE TEAM ROLES -->
+          <div id="rolesBlock" class="roles-divider" style="scroll-margin-top: 90px;">
+            <div class="onboarding-block-head">
+              <h3 class="onboarding-subhead">🦸 4 роли в команде: выберите свою суперсилу</h3>
+              <span style="font-size:13px; font-weight:700; color:var(--ink-soft);">Нажмите на свою карточку — сайт подсветит ваши блоки в досье ↓</span>
+            </div>
+
+            <div class="roles-grid" id="rolesGrid"></div>
+          </div>
+
+          <!-- 2-MINUTE PITCH FORMULA STRIP -->
+          <div class="pitch-strip">
+            <div class="pitch-strip-head">
+              <div style="font-family:'Unbounded',sans-serif; font-size:15px; font-weight:800;">
+                🎤 Формула идеального 2-минутного питча (синхронно с печатным бланком команды)
+              </div>
+              <span class="inline-ui-tag">МАКСИМУМ ЖЮРИ: 20 БАЛЛОВ</span>
+            </div>
+            <div class="pitch-frames-grid">
+              <div class="pitch-frame">
+                <span class="pitch-frame-time">КАДР 1 • 25 СЕК</span>
+                <h5>Диагноз бизнеса</h5>
+                <p>Где главная финансовая дыра компании и почему страдают клиенты или сотрудники?</p>
+              </div>
+              <div class="pitch-frame">
+                <span class="pitch-frame-time">КАДР 2 • 45 СЕК</span>
+                <h5>IT-Связка на $100K</h5>
+                <p>Что именно купили в Маркете и как инструменты передают данные друг другу (А ➔ Б ➔ В).</p>
+              </div>
+              <div class="pitch-frame">
+                <span class="pitch-frame-time">КАДР 3 • 25 СЕК</span>
+                <h5>Ответ Чёрному лебедю</h5>
+                <p>Какой форс-мажор выпал в Раунде 2 и за счёт чего ваша система выдержала удар?</p>
+              </div>
+              <div class="pitch-frame">
+                <span class="pitch-frame-time">КАДР 4 • 25 СЕК</span>
+                <h5>Деньги и Люди (Итог)</h5>
+                <p>За счёт чего окупится проект и почему люди реально будут им пользоваться без бунта?</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 CASES OVERVIEW GRID -->
+    <section id="cases" style="scroll-margin-top: 85px;">
+      <div class="section-head">
+        <div>
+          <span class="poster-kicker" style="margin-bottom:8px;">📂 ШАГ 1 • ВЫБЕРИТЕ БИЗНЕС ВАШЕЙ КОМАНДЫ (6 КЕЙСОВ)</span>
           <h2 class="section-title">Витрина бизнесов в кризисе</h2>
         </div>
-        <div style="font-size:14px; font-weight:600; color:var(--ink-soft);">Нажмите на любую карточку, чтобы открыть полное досье ↓</div>
+        <div style="font-size:14px; font-weight:700; color:var(--ink-soft);">Нажмите на карточку своей компании, чтобы открыть досье ↓</div>
       </div>
 
       <div class="cases-overview-grid" id="casesOverviewGrid"></div>
@@ -98,9 +281,10 @@
     <section id="dossierSection" class="dossier-anchor">
       <div class="section-head" style="margin-bottom: 10px;">
         <div>
-          <span class="poster-kicker" style="margin-bottom:6px; background:var(--pink); color:#fff;">🔎 СЕКРЕТНОЕ ДОСЬЕ КОМПАНИИ</span>
-          <h2 class="section-title">Глубокий разбор проблем</h2>
+          <span class="poster-kicker" style="margin-bottom:6px; background:var(--pink); color:#fff;">🔎 ШАГ 2 • СЕКРЕТНОЕ ДОСЬЕ И РАЗБОР ПРОБЛЕМ</span>
+          <h2 class="section-title">Глубокий рентген компании</h2>
         </div>
+        <div style="font-size:13.5px; font-weight:700; color:var(--ink-soft);">Переключайте вкладки или нажмите «📌 Выбрать этот кейс» в шапке досье</div>
       </div>
 
       <!-- Quick Switcher Tabs -->
@@ -114,7 +298,7 @@
     <section id="market" class="market-section">
       <div class="section-head">
         <div>
-          <span class="poster-kicker" style="margin-bottom:8px; background:var(--lime); color:var(--ink); border:2px solid var(--ink);">🛒 КОНСТРУКТОР РЕШЕНИЯ • РАУНД 1</span>
+          <span class="poster-kicker" style="margin-bottom:8px; background:var(--lime); color:var(--ink); border:2px solid var(--ink);">🛒 ШАГ 3 • КОНСТРУКТОР РЕШЕНИЯ (ЛИМИТ $100K)</span>
           <h2 class="section-title">IT-Маркет: закупка на $100K</h2>
         </div>
         <button class="brutal-btn" onclick="clearCart()">↺ Очистить корзину</button>
@@ -135,7 +319,7 @@
             <div class="budget-bar-inner" id="budgetBarInner"></div>
           </div>
         </div>
-        <button class="brutal-btn lime" onclick="openStackModal()">⚡ Открыть наш стек</button>
+        <button class="brutal-btn lime" onclick="openStackModal()">⚡ Проверить наш стек</button>
       </div>
 
       <!-- Category Filters -->
@@ -199,8 +383,60 @@
   <script src="./qrcode.js"></script>
   <script>
     const BUDGET_MAX = 100;
+
+    const ROLES_DATA = [
+      {
+        id: "ceo",
+        num: "01",
+        tag: "РОЛЬ 01 • ЛИДЕР",
+        emoji: "🎤",
+        shortName: "CEO / Визионер",
+        title: "CEO / Визионер",
+        color: "#C8FF00",
+        desc: "Держит фокус команды, следит за временем, отсекает лишние споры и зажигательно питчит решение в финале за 2 минуты.",
+        siteFocus: "Закрепи кейс («📌»), изучи ⚠️ Ловушку кейса и собери структуру речи в «⚡ Наш стек»."
+      },
+      {
+        id: "econ",
+        num: "02",
+        tag: "РОЛЬ 02 • ФИНАНСЫ",
+        emoji: "💰",
+        shortName: "Экономист (CFO)",
+        title: "CFO / Экономист",
+        color: "#FFB800",
+        desc: "Хранитель бюджета $100K. Считает, где сгорает маржа бизнеса, отсекает пустой хайп и обосновывает окупаемость (ROI).",
+        siteFocus: "Копай блок «💸 Финансовый рентген» в досье и контролируй шкалу $100K в IT-Маркете."
+      },
+      {
+        id: "psych",
+        num: "03",
+        tag: "РОЛЬ 03 • ЛЮДИ И UX",
+        emoji: "❤️",
+        shortName: "Психолог и UX",
+        title: "Психолог & UX-эксперт",
+        color: "#B47EFF",
+        desc: "Адвокат клиентов и сотрудников! Следит, чтобы людям было удобно и не страшно, а уставший персонал не устроил саботаж.",
+        siteFocus: "Читай «🧠 Перехват чатов и жалоб» в досье и проверь лот #08 «Психология внедрения» ($15K)."
+      },
+      {
+        id: "arch",
+        num: "04",
+        tag: "РОЛЬ 04 • СИСТЕМЩИК",
+        emoji: "🧩",
+        shortName: "Архитектор",
+        title: "Бизнес-архитектор",
+        color: "#00E599",
+        desc: "Собирает отдельные IT-инструменты в единую живую цепочку А ➔ Б ➔ В (кто куда нажимает и как текут данные без ручного хаоса).",
+        siteFocus: "Ищи 💥 Точку разрыва в блоке «⚙️ Процесс AS-IS» и проверяй связность в «⚡ Наш стек»."
+      }
+    ];
+
     let activeCaseId = localStorage.getItem("bi_active_case") || window.CASES_DATA[0].id;
     let pinnedCaseId = localStorage.getItem("bi_pinned_case") || window.CASES_DATA[0].id;
+    let isCaseConfirmed = localStorage.getItem("bi_case_confirmed") === "1" || Boolean(localStorage.getItem("bi_pinned_case"));
+    let selectedRole = localStorage.getItem("bi_selected_role") || "";
+    let isGuideCollapsed = localStorage.getItem("bi_guide_collapsed") === "1";
+
     let cartIds = [];
     try {
       cartIds = JSON.parse(localStorage.getItem("bi_cart_ids") || "[]");
@@ -209,7 +445,12 @@
 
     function saveState() {
       localStorage.setItem("bi_active_case", activeCaseId);
-      localStorage.setItem("bi_pinned_case", pinnedCaseId);
+      if (isCaseConfirmed) {
+        localStorage.setItem("bi_pinned_case", pinnedCaseId);
+        localStorage.setItem("bi_case_confirmed", "1");
+      }
+      localStorage.setItem("bi_selected_role", selectedRole);
+      localStorage.setItem("bi_guide_collapsed", isGuideCollapsed ? "1" : "0");
       localStorage.setItem("bi_cart_ids", JSON.stringify(cartIds));
     }
 
@@ -220,11 +461,117 @@
       t.style.color = color;
       t.classList.add("show");
       clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2500);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
     }
 
     function getCase(id) {
       return window.CASES_DATA.find(c => c.id === id) || window.CASES_DATA[0];
+    }
+
+    function getRole(id) {
+      return ROLES_DATA.find(r => r.id === id) || null;
+    }
+
+    // --- Onboarding Collapse Toggle ---
+    function applyOnboardingCollapseUI() {
+      const shell = document.getElementById("onboardingShell");
+      const btn = document.getElementById("toggleGuideBtn");
+      if (!shell || !btn) return;
+      shell.classList.toggle("collapsed", isGuideCollapsed);
+      btn.textContent = isGuideCollapsed ? "Развернуть правила и роли ▼" : "Свернуть правила ▲";
+    }
+
+    function toggleOnboarding() {
+      isGuideCollapsed = !isGuideCollapsed;
+      saveState();
+      applyOnboardingCollapseUI();
+    }
+
+    // --- Render 4 Interactive Team Roles ---
+    function renderRoles() {
+      const grid = document.getElementById("rolesGrid");
+      if (!grid) return;
+      grid.innerHTML = ROLES_DATA.map(r => {
+        const isActive = selectedRole === r.id;
+        return `
+          <button type="button" class="role-card ${isActive ? 'active-role' : ''}" onclick="selectRole('${r.id}')">
+            <div>
+              <div class="role-badge-row">
+                <span class="role-pill" style="background:${r.color};">${r.tag}</span>
+                <span class="role-emoji">${r.emoji}</span>
+              </div>
+              <h4>${r.title}</h4>
+              <p>${r.desc}</p>
+            </div>
+            <div>
+              <div class="role-site-focus">
+                <strong>Куда смотреть на сайте:</strong> ${r.siteFocus}
+              </div>
+              <div class="role-select-indicator">
+                ${isActive ? '✓ МОЯ РОЛЬ В КОМАНДЕ' : 'ВЫБРАТЬ ЭТУ РОЛЬ'}
+              </div>
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectRole(roleId) {
+      if (selectedRole === roleId) {
+        selectedRole = "";
+        showToast("Подсветка роли отключена", "var(--ink)", "#FFFFFF");
+      } else {
+        selectedRole = roleId;
+        const r = getRole(roleId);
+        if (r) {
+          showToast(`${r.emoji} Ваша роль: ${r.shortName} — нужные блоки подсвечены в досье!`, "var(--lime)", "var(--ink)");
+        }
+      }
+      saveState();
+      renderRoles();
+      renderDossier();
+      renderMarket();
+      updateStepperUI();
+    }
+
+    // --- Update Live 4-Step Player Progress Bar ---
+    function updateStepperUI() {
+      const roleObj = getRole(selectedRole);
+      const pinned = getCase(pinnedCaseId);
+      const spent = getSpent();
+
+      // Step 1: Role
+      const s1 = document.getElementById("stepCard1");
+      s1.classList.toggle("done", Boolean(roleObj));
+      document.getElementById("stepStatus1").textContent = roleObj ? "✓ ВЫБРАНО" : "ШАГ 1";
+      document.getElementById("stepSub1").textContent = roleObj
+        ? `${roleObj.emoji} Вы: ${roleObj.shortName}`
+        : "Нажмите на свою роль из 4 карточек ↓";
+
+      // Step 2: Case selection
+      const s2 = document.getElementById("stepCard2");
+      s2.classList.toggle("done", isCaseConfirmed);
+      document.getElementById("stepStatus2").textContent = isCaseConfirmed ? "✓ ЗАКРЕПЛЁН" : "ШАГ 2";
+      document.getElementById("stepSub2").textContent = isCaseConfirmed
+        ? `📌 ${pinned.num} • ${pinned.shortName}`
+        : "Откройте свой бизнес и нажмите «📌 Выбрать»";
+
+      // Step 3: Dossier
+      const s3 = document.getElementById("stepCard3");
+      s3.classList.toggle("done", isCaseConfirmed);
+      document.getElementById("stepStatus3").textContent = isCaseConfirmed ? `КЕЙС #${pinned.num}` : "ШАГ 3";
+      document.getElementById("stepSub3").textContent = roleObj
+        ? `Подсвечена зона: ${roleObj.shortName}`
+        : "Рентген денег + чаты людей + ловушка";
+
+      // Step 4: IT-Market Stack
+      const s4 = document.getElementById("stepCard4");
+      const stackReady = cartIds.length >= 2;
+      s4.classList.toggle("done", stackReady);
+      document.getElementById("stepStatus4").textContent = stackReady ? `✓ $${spent}K / $100K` : `$${spent}K / $100K`;
+      document.getElementById("stepSub4").textContent = cartIds.length > 0
+        ? `В стеке лотов: ${cartIds.length} (остаток $${BUDGET_MAX - spent}K)`
+        : "Купите 3–5 инструментов в связку";
     }
 
     // --- Render 6 Overview Cards ---
@@ -232,7 +579,7 @@
       const grid = document.getElementById("casesOverviewGrid");
       grid.innerHTML = window.CASES_DATA.map(c => {
         const isActive = c.id === activeCaseId;
-        const isPinned = c.id === pinnedCaseId;
+        const isPinned = isCaseConfirmed && c.id === pinnedCaseId;
         return `
           <article class="case-mini-card ${isActive ? 'active-card' : ''}" onclick="selectCase('${c.id}', true)">
             <div>
@@ -248,11 +595,11 @@
                 <strong>${c.heroStats[0].num}</strong>
                 <span>${c.heroStats[0].label} — ${c.heroStats[0].sub}</span>
               </div>
-              <div style="display:flex; justify-content:space-between; align-items:center;">
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800;">
-                  ${isPinned ? '📌 КЕЙС ВАШЕЙ КОМАНДЫ' : 'БЮДЖЕТ: $100K'}
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; ${isPinned ? 'background:var(--lime); padding:3px 8px; border-radius:6px; border:1.5px solid var(--ink);' : ''}">
+                  ${isPinned ? '📌 КЕЙС НАШЕЙ КОМАНДЫ' : 'БЮДЖЕТ: $100K'}
                 </span>
-                <span style="font-family:'Unbounded',sans-serif; font-size:12px; font-weight:800;">ДОСЬЕ →</span>
+                <span style="font-family:'Unbounded',sans-serif; font-size:12px; font-weight:800; white-space:nowrap;">ДОСЬЕ →</span>
               </div>
             </div>
           </article>
@@ -265,12 +612,17 @@
       const strip = document.getElementById("caseTabsStrip");
       strip.innerHTML = window.CASES_DATA.map(c => `
         <button class="case-tab-btn ${c.id === activeCaseId ? 'active' : ''}" onclick="selectCase('${c.id}', false)">
-          ${c.num} • ${c.shortName} ${c.id === pinnedCaseId ? '📌' : ''}
+          ${c.num} • ${c.shortName} ${(isCaseConfirmed && c.id === pinnedCaseId) ? '📌' : ''}
         </button>
       `).join("");
 
       const c = getCase(activeCaseId);
-      const isPinned = c.id === pinnedCaseId;
+      const isPinned = isCaseConfirmed && c.id === pinnedCaseId;
+
+      const isEconFocus = selectedRole === "econ";
+      const isPsychFocus = selectedRole === "psych";
+      const isArchFocus = selectedRole === "arch";
+      const isCeoFocus = selectedRole === "ceo";
 
       const passportHtml = c.passport.map(p => `
         <div class="passport-chip"><span>${p.label}:</span><strong>${p.val}</strong></div>
@@ -329,10 +681,13 @@
             <p class="dossier-tagline">${c.tagline}</p>
             <div class="passport-grid">${passportHtml}</div>
           </div>
-          <div>
+          <div style="display:flex; flex-direction:column; align-items:flex-start; gap:8px;">
             <button class="brutal-btn ${isPinned ? 'ink' : ''}" style="font-size:13px; padding:12px 18px;" onclick="pinCase('${c.id}')">
               ${isPinned ? '✓ КЕЙС ЗАКРЕПЛЁН ЗА НАМИ' : '📌 ВЫБРАТЬ ЭТОТ КЕЙС'}
             </button>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; opacity:0.88;">
+              ${isPinned ? 'Привязан к вашей корзине $100K ↓' : 'Нажмите, если этот бизнес достался вашей команде'}
+            </span>
           </div>
         </div>
 
@@ -340,41 +695,50 @@
           <div class="shock-stats-grid">${statsHtml}</div>
 
           <div class="investigation-cols">
-            <div class="panel-box">
+            <div class="panel-box ${isEconFocus ? 'role-zone-focus' : ''}">
               <div class="panel-header">
                 <h4>💸 Финансовый рентген</h4>
-                <span class="role-hint-tag" style="background:#FFF4CC;">ПОЛЕ ЭКОНОМИСТОВ</span>
+                ${isEconFocus
+                  ? `<span class="my-zone-pill">💰 ВАША ЗОНА • ЭКОНОМИСТ</span>`
+                  : `<span class="role-hint-tag" style="background:#FFF4CC;">ПОЛЕ ЭКОНОМИСТОВ</span>`
+                }
               </div>
               ${leaksHtml}
             </div>
 
-            <div class="panel-box">
+            <div class="panel-box ${isPsychFocus ? 'role-zone-focus' : ''}">
               <div class="panel-header">
                 <h4>🧠 Перехват чатов и жалоб</h4>
-                <span class="role-hint-tag" style="background:#F3E8FF;">ПОЛЕ ПСИХОЛОГОВ</span>
+                ${isPsychFocus
+                  ? `<span class="my-zone-pill">❤️ ВАША ЗОНА • ПСИХОЛОГ</span>`
+                  : `<span class="role-hint-tag" style="background:#F3E8FF;">ПОЛЕ ПСИХОЛОГОВ</span>`
+                }
               </div>
               ${voicesHtml}
             </div>
           </div>
 
-          <div class="process-block">
+          <div class="process-block ${isArchFocus ? 'role-zone-focus' : ''}">
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
               <h4 style="font-family:'Unbounded',sans-serif; font-size:16px;">⚙️ Как сломан процесс сейчас (AS-IS)</h4>
-              <span class="role-hint-tag" style="background:#FFFFFF;">ПОЛЕ АРХИТЕКТОРА</span>
+              ${isArchFocus
+                ? `<span class="my-zone-pill">🧩 ВАША ЗОНА • АРХИТЕКТОР</span>`
+                : `<span class="role-hint-tag" style="background:#FFFFFF;">ПОЛЕ АРХИТЕКТОРА</span>`
+              }
             </div>
             <div class="process-steps-grid">${procHtml}</div>
           </div>
 
-          <div class="hazard-trap">
+          <div class="hazard-trap ${isCeoFocus ? 'role-zone-focus' : ''}">
             <div class="hazard-stripe"></div>
             <div class="hazard-content">
-              <span class="hazard-badge">⚠️ ЛОВУШКА КЕЙСА</span>
+              <span class="hazard-badge">${isCeoFocus ? '🎤 ФОКУС CEO • ЛОВУШКА' : '⚠️ ЛОВУШКА КЕЙСА'}</span>
               <p style="font-size:14.5px; font-weight:600; color:var(--ink);">${c.trap}</p>
             </div>
           </div>
 
           <div style="margin-top:22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-top:16px; border-top:2px dashed rgba(13,13,17,0.18);">
-            <div style="font-size:14.5px; font-weight:700;">Диагноз ясен? Пора собрать IT-систему в пределах $100K!</div>
+            <div style="font-size:14.5px; font-weight:700;">Диагноз ясен? Закрепите компанию и переходите к закупке IT-системы на $100K!</div>
             <a href="#market" class="brutal-btn lime" onclick="pinCase('${c.id}', true)">🛒 Собрать решение для «${c.shortName}» →</a>
           </div>
         </div>
@@ -383,9 +747,14 @@
 
     function selectCase(id, shouldScroll) {
       activeCaseId = id;
+      if (!isCaseConfirmed) {
+        pinnedCaseId = id;
+      }
       saveState();
       renderCasesOverview();
       renderDossier();
+      updateBudgetUI();
+      updateStepperUI();
       if (shouldScroll) {
         document.getElementById("dossierSection").scrollIntoView({ behavior: "smooth" });
       }
@@ -394,10 +763,12 @@
     function pinCase(id, silent = false) {
       pinnedCaseId = id;
       activeCaseId = id;
+      isCaseConfirmed = true;
       saveState();
       renderCasesOverview();
       renderDossier();
       updateBudgetUI();
+      updateStepperUI();
       if (!silent) {
         const c = getCase(id);
         showToast(`📌 Кейс «${c.shortName}» закреплён за вашей командой!`, "var(--lime)", "var(--ink)");
@@ -438,6 +809,7 @@
       saveState();
       renderMarket();
       updateBudgetUI();
+      updateStepperUI();
     }
 
     function clearCart() {
@@ -445,6 +817,7 @@
       saveState();
       renderMarket();
       updateBudgetUI();
+      updateStepperUI();
       showToast("Корзина очищена — у вас снова $100K", "var(--ink)", "var(--lime)");
     }
 
@@ -453,6 +826,12 @@
       const items = window.MARKET_DATA.filter(m => marketFilter === "all" || m.category === marketFilter);
       grid.innerHTML = items.map(m => {
         const inCart = cartIds.includes(m.id);
+        let roleHint = "";
+        if (selectedRole === "psych" && m.id === "change") {
+          roleHint = `<div style="margin-bottom:12px;"><span class="my-zone-pill">❤️ РЕКОМЕНДАЦИЯ ПСИХОЛОГУ: ЗАЩИТА ОТ БУНТА КОМАНДЫ</span></div>`;
+        } else if (selectedRole === "econ" && m.id === "superapp") {
+          roleHint = `<div style="margin-bottom:12px;"><span class="my-zone-pill">💰 ВНИМАНИЕ ЭКОНОМИСТА: СЪЕДАЕТ 55% БЮДЖЕТА!</span></div>`;
+        }
         return `
           <div class="lot-card ${inCart ? 'in-cart' : ''}">
             <div>
@@ -466,6 +845,7 @@
               <h4>${m.name}</h4>
               <p class="lot-desc">${m.humanDesc}</p>
               <div class="lot-solves"><strong>Какую боль закрывает:</strong> ${m.solves}</div>
+              ${roleHint}
             </div>
             <button class="brutal-btn ${inCart ? 'ink' : 'lime'}" style="width:100%; padding:12px; font-size:13px;" onclick="toggleLot('${m.id}')">
               ${inCart ? '✓ В НАШЕМ СТЕКЕ (УБРАТЬ)' : '+ ДОБАВИТЬ В СТЕК ($' + m.price + 'K)'}
@@ -480,7 +860,9 @@
       const left = BUDGET_MAX - spent;
       const pinned = getCase(pinnedCaseId);
 
-      document.getElementById("hudPinnedCase").textContent = `КЕЙС КОМАНДЫ: ${pinned.num} • ${pinned.shortName.toUpperCase()}`;
+      document.getElementById("hudPinnedCase").textContent = isCaseConfirmed
+        ? `📌 КЕЙС КОМАНДЫ: ${pinned.num} • ${pinned.shortName.toUpperCase()}`
+        : `ВЫБРАН ДЛЯ ПРОСМОТРА: ${pinned.num} • ${pinned.shortName.toUpperCase()} (НЕ ЗАКРЕПЛЁН)`;
       document.getElementById("budgetSpentLabel").textContent = `Потрачено: $${spent}K`;
       document.getElementById("budgetLeftLabel").textContent = `Остаток: $${left}K из $${BUDGET_MAX}K`;
 
@@ -489,7 +871,7 @@
       bar.style.background = spent > 90 ? "var(--pink)" : (spent >= 70 ? "var(--amber)" : "var(--lime)");
 
       document.getElementById("headerStackBtn").textContent = `⚡ Стек ($${spent}K)`;
-      document.getElementById("dockCaseName").textContent = `${pinned.num} • ${pinned.shortName}`;
+      document.getElementById("dockCaseName").textContent = `${isCaseConfirmed ? '📌 ' : ''}${pinned.num} • ${pinned.shortName}`;
       document.getElementById("dockBudgetText").textContent = `Бюджет: $${spent}K / $100K`;
       document.getElementById("dockStackBtn").textContent = `⚡ Наш стек (${cartIds.length})`;
     }
@@ -539,9 +921,23 @@
         </div>
       `).join("");
 
+      const pitchHintHtml = `
+        <div style="background:var(--bg); border:2px solid var(--ink); border-radius:14px; padding:13px 15px; margin-top:14px; font-size:12.5px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; margin-bottom:6px;">🎤 ПЛАН ВАШЕГО 2-МИНУТНОГО ПИТЧА:</div>
+          <div style="display:grid; gap:4px; color:var(--ink-soft);">
+            <div><strong>1. Диагноз (25 сек):</strong> главная дыра в деньгах + боль людей</div>
+            <div><strong>2. IT-Связка (45 сек):</strong> цепочка купленных лотов А ➔ Б ➔ В</div>
+            <div><strong>3. Чёрный лебедь (25 сек):</strong> как отбили кризис из Раунда 2</div>
+            <div><strong>4. Итог (25 сек):</strong> окупаемость для бизнеса и польза людям</div>
+          </div>
+        </div>
+      `;
+
       document.getElementById("stackModalBody").innerHTML = `
         <div style="padding:14px 16px; border-radius:14px; border:2px solid var(--ink); background:${pinned.color}; color:${pinned.textOnColor}; margin-bottom:16px;">
-          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800;">СПАСАЕМ КОМПАНИЮ:</div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800;">
+            ${isCaseConfirmed ? '📌 СПАСАЕМ КОМПАНИЮ:' : '⚠️ КЕЙС ПОКА НЕ ЗАКРЕПЛЁН (ТЕКУЩИЙ ПРОСМОТР):'}
+          </div>
           <div style="font-family:'Unbounded',sans-serif; font-size:19px; font-weight:900;">${pinned.title}</div>
         </div>
 
@@ -552,6 +948,7 @@
 
         ${listHtml}
         ${diagHtml}
+        ${pitchHintHtml}
 
         ${items.length > 0 ? `
           <button class="brutal-btn lime" style="width:100%; margin-top:16px; padding:13px; font-size:13px;" onclick="copyStackSummary()">
@@ -575,7 +972,10 @@
         `Кейс: ${pinned.title}`,
         `Купленный IT-стек ($${spent}K из $100K):`,
         ...items.map(i => `• #${i.num} ${i.name} ($${i.price}K)`),
-        `Резерв бюджета: $${BUDGET_MAX - spent}K`
+        `Резерв бюджета: $${BUDGET_MAX - spent}K`,
+        ``,
+        `План питча (2 мин):`,
+        `1) Диагноз (25с) -> 2) Цепочка IT-связки (45с) -> 3) Ответ Чёрному лебедю (25с) -> 4) Деньги и Люди (25с)`
       ].join("\n");
       navigator.clipboard.writeText(text).then(() => {
         showToast("✓ Шпаргалка скопирована в буфер обмена!", "var(--lime)", "var(--ink)");
@@ -601,10 +1001,13 @@
     }
 
     // Init
+    applyOnboardingCollapseUI();
+    renderRoles();
     renderCasesOverview();
     renderDossier();
     renderMarket();
     updateBudgetUI();
+    updateStepperUI();
   </script>
 </body>
 </html>
