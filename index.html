@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>БИЗНЕС.РЕБУТ // Хаб кейсов и IT-Маркет ($100K)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700;800&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Toast Alert -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Kinetic Marquee Ticker -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      БИЗНЕС.РЕБУТ ⚡ NO-CODE МИНИ-ХАКАТОН ⚡ БЮДЖЕТ КОМАНДЫ $100K ⚡ 6 КОМПАНИЙ В КРИЗИСЕ ⚡ 0% КОДА — 100% ЭКОНОМИКИ И ПСИХОЛОГИИ ⚡ СПАСИ БИЗНЕС ЗА 60 МИНУТ ⚡&nbsp;&nbsp;&nbsp;
+      БИЗНЕС.РЕБУТ ⚡ NO-CODE МИНИ-ХАКАТОН ⚡ БЮДЖЕТ КОМАНДЫ $100K ⚡ 6 КОМПАНИЙ В КРИЗИСЕ ⚡ 0% КОДА — 100% ЭКОНОМИКИ И ПСИХОЛОГИИ ⚡ СПАСИ БИЗНЕС ЗА 60 МИНУТ ⚡&nbsp;&nbsp;&nbsp;
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo-lockup">
+        <span class="logo-mark">БИ // РЕБУТ</span>
+        <span class="logo-text">CASE HUB</span>
+      </a>
+      <nav class="header-nav">
+        <a href="#cases" class="brutal-btn">📂 Кейсы</a>
+        <a href="#market" class="brutal-btn">🛒 Маркет</a>
+        <button class="brutal-btn" onclick="openQRModal()" title="Показать QR-код на экран">📲 QR</button>
+        <button class="brutal-btn lime" onclick="openStackModal()" id="headerStackBtn">⚡ Стек ($0K)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO POSTER -->
+    <section class="hero-poster">
+      <div class="hero-grid">
+        <div>
+          <span class="poster-kicker">⚡ ХАБ УЧАСТНИКА • БИЗНЕС-ИНФОРМАТИКА</span>
+          <h1 class="hero-title">
+            РАСКОПАЙ БОЛЬ.<br>
+            СОБЕРИ <span class="highlight-box">IT-СИСТЕМУ</span>.<br>
+            СПАСИ БИЗНЕС.
+          </h1>
+          <p class="hero-lead">
+            Перед вами реальные досье 6 компаний на грани провала. Изучите, где у них сгорают деньги и почему страдают живые люди, а затем закупите связку технологий строго на <strong>$100K</strong>.
+          </p>
+          <div class="hero-badges">
+            <span class="sticker-pill">💸 Юнит-экономика</span>
+            <span class="sticker-pill">🧠 Психология и UX</span>
+            <span class="sticker-pill">⚙️ Процессы AS-IS</span>
+            <span class="sticker-pill">🛒 Лимит $100K</span>
+          </div>
+        </div>
+
+        <div class="hero-mission-card">
+          <h3>🎯 КАК РАБОТАТЬ С САЙТОМ</h3>
+          <ul class="mission-steps">
+            <li>
+              <span class="step-num">01</span>
+              <div><strong>Выберите свой кейс</strong> ниже и нажмите «Закрепить за командой».</div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div><strong>Изучите досье:</strong> экономисты ищут утечки маржи, психологи читают чаты клиентов и персонала.</div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div><strong>Соберите корзину</strong> в IT-Маркете до <strong>$100K</strong> и проверьте баланс своего стека!</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 CASES OVERVIEW GRID -->
+    <section id="cases" style="scroll-margin-top: 80px;">
+      <div class="section-head">
+        <div>
+          <span class="poster-kicker" style="margin-bottom:8px;">📂 ВЫБОР КЛИЕНТА • 6 КОМПАНИЙ</span>
+          <h2 class="section-title">Витрина бизнесов в кризисе</h2>
+        </div>
+        <div style="font-size:14px; font-weight:600; color:var(--ink-soft);">Нажмите на любую карточку, чтобы открыть полное досье ↓</div>
+      </div>
+
+      <div class="cases-overview-grid" id="casesOverviewGrid"></div>
+    </section>
+
+    <!-- ACTIVE CASE DEEP DOSSIER -->
+    <section id="dossierSection" class="dossier-anchor">
+      <div class="section-head" style="margin-bottom: 10px;">
+        <div>
+          <span class="poster-kicker" style="margin-bottom:6px; background:var(--pink); color:#fff;">🔎 СЕКРЕТНОЕ ДОСЬЕ КОМПАНИИ</span>
+          <h2 class="section-title">Глубокий разбор проблем</h2>
+        </div>
+      </div>
+
+      <!-- Quick Switcher Tabs -->
+      <div class="case-tabs-strip" id="caseTabsStrip"></div>
+
+      <!-- Dynamic Dossier Shell -->
+      <div class="dossier-shell" id="dossierShell"></div>
+    </section>
+
+    <!-- INTERACTIVE IT-MARKET ($100K) -->
+    <section id="market" class="market-section">
+      <div class="section-head">
+        <div>
+          <span class="poster-kicker" style="margin-bottom:8px; background:var(--lime); color:var(--ink); border:2px solid var(--ink);">🛒 КОНСТРУКТОР РЕШЕНИЯ • РАУНД 1</span>
+          <h2 class="section-title">IT-Маркет: закупка на $100K</h2>
+        </div>
+        <button class="brutal-btn" onclick="clearCart()">↺ Очистить корзину</button>
+      </div>
+
+      <!-- Live Budget HUD -->
+      <div class="budget-hud">
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--lime); font-weight:800;" id="hudPinnedCase">КЕЙС: БОДРЫЙ ЕНОТ</div>
+          <div style="font-family:'Unbounded',sans-serif; font-size:20px; font-weight:900; margin-top:2px;">Бюджет вашей команды</div>
+        </div>
+        <div class="budget-meter-wrap">
+          <div class="budget-numbers">
+            <span id="budgetSpentLabel">Потрачено: $0K</span>
+            <span id="budgetLeftLabel" style="color:var(--lime);">Остаток: $100K из $100K</span>
+          </div>
+          <div class="budget-bar-outer">
+            <div class="budget-bar-inner" id="budgetBarInner"></div>
+          </div>
+        </div>
+        <button class="brutal-btn lime" onclick="openStackModal()">⚡ Открыть наш стек</button>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="filter-row" id="marketFilters">
+        <button class="filter-chip active" data-cat="all" onclick="setMarketFilter('all')">ВСЕ ЛОТЫ (10)</button>
+        <button class="filter-chip" data-cat="client" onclick="setMarketFilter('client')">КЛИЕНТЫ И ПРОДАЖИ</button>
+        <button class="filter-chip" data-cat="ops" onclick="setMarketFilter('ops')">ОПЕРАЦИОНКА И ДЕНЬГИ</button>
+        <button class="filter-chip" data-cat="data" onclick="setMarketFilter('data')">ИИ И АНАЛИТИКА</button>
+        <button class="filter-chip" data-cat="people" onclick="setMarketFilter('people')">ЛЮДИ И КОМАНДА</button>
+      </div>
+
+      <!-- 10 Lots Grid -->
+      <div class="market-cards-grid" id="marketGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Mobile/Desktop Bottom Dock -->
+  <div class="bottom-dock">
+    <div class="dock-info">
+      <span class="dock-case-pill" id="dockCaseName">01 • Бодрый Енот</span>
+      <span class="dock-budget-text" id="dockBudgetText">Бюджет: $0K / $100K</span>
+    </div>
+    <div style="display:flex; gap:8px;">
+      <a href="#market" class="brutal-btn" style="padding:8px 12px; font-size:12px;">🛒 Маркет</a>
+      <button class="brutal-btn lime" style="padding:8px 14px; font-size:12px;" onclick="openStackModal()" id="dockStackBtn">⚡ Наш стек (0)</button>
+    </div>
+  </div>
+
+  <!-- MODAL 1: TEAM STACK & ARCHITECTURE DIAGNOSTICS -->
+  <div class="modal-overlay" id="stackModal" onclick="if(event.target===this) closeStackModal()">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <span class="poster-kicker" style="margin-bottom:0;">⚡ ПАСПОРТ ВАШЕГО РЕШЕНИЯ</span>
+        <button class="brutal-btn" style="padding:6px 12px;" onclick="closeStackModal()">✕</button>
+      </div>
+      <div id="stackModalBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: PROJECTOR QR CODE FOR CLASSROOM -->
+  <div class="modal-overlay" id="qrModal" onclick="if(event.target===this) closeQRModal()">
+    <div class="modal-card" style="max-width:480px; text-align:center;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <span class="poster-kicker" style="margin-bottom:0;">📲 ОТКРЫТЬ НА ТЕЛЕФОНЕ</span>
+        <button class="brutal-btn" style="padding:6px 12px;" onclick="closeQRModal()">✕</button>
+      </div>
+      <h3 style="font-family:'Unbounded',sans-serif; font-size:20px; margin-bottom:6px;">Сканируй и выбирай кейс</h3>
+      <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;">Наведите камеру смартфона на QR-код, чтобы открыть досье компаний и корзину $100K</p>
+
+      <div id="qrSvgBox" style="display:inline-block; padding:14px; background:#fff; border:var(--border); border-radius:16px; box-shadow:var(--shadow-md); margin-bottom:16px;"></div>
+
+      <div style="text-align:left;">
+        <label style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; display:block; margin-bottom:5px;">ССЫЛКА ДЛЯ ГЕНЕРАЦИИ QR (МОЖНО ВСТАВИТЬ СВОЮ):</label>
+        <input id="qrUrlInput" type="text" style="width:100%; padding:10px 12px; border:2px solid var(--ink); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:12.5px;" oninput="updateQR(this.value)" />
+      </div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./qrcode.js"></script>
+  <script>
+    const BUDGET_MAX = 100;
+    let activeCaseId = localStorage.getItem("bi_active_case") || window.CASES_DATA[0].id;
+    let pinnedCaseId = localStorage.getItem("bi_pinned_case") || window.CASES_DATA[0].id;
+    let cartIds = [];
+    try {
+      cartIds = JSON.parse(localStorage.getItem("bi_cart_ids") || "[]");
+    } catch (_) { cartIds = []; }
+    let marketFilter = "all";
+
+    function saveState() {
+      localStorage.setItem("bi_active_case", activeCaseId);
+      localStorage.setItem("bi_pinned_case", pinnedCaseId);
+      localStorage.setItem("bi_cart_ids", JSON.stringify(cartIds));
+    }
+
+    function showToast(msg, bg = "var(--pink)", color = "#FFFFFF") {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.style.background = bg;
+      t.style.color = color;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2500);
+    }
+
+    function getCase(id) {
+      return window.CASES_DATA.find(c => c.id === id) || window.CASES_DATA[0];
+    }
+
+    // --- Render 6 Overview Cards ---
+    function renderCasesOverview() {
+      const grid = document.getElementById("casesOverviewGrid");
+      grid.innerHTML = window.CASES_DATA.map(c => {
+        const isActive = c.id === activeCaseId;
+        const isPinned = c.id === pinnedCaseId;
+        return `
+          <article class="case-mini-card ${isActive ? 'active-card' : ''}" onclick="selectCase('${c.id}', true)">
+            <div>
+              <div class="mini-top">
+                <span class="case-code-tag" style="background:${c.color}; color:${c.textOnColor};">${c.code}</span>
+                <div class="mini-icon">${c.svgIcon}</div>
+              </div>
+              <h3>${c.title}</h3>
+              <p style="font-size:13.5px; color:var(--ink-soft);">${c.tagline}</p>
+            </div>
+            <div>
+              <div class="mini-pain-stat" style="background:${c.colorSoft};">
+                <strong>${c.heroStats[0].num}</strong>
+                <span>${c.heroStats[0].label} — ${c.heroStats[0].sub}</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800;">
+                  ${isPinned ? '📌 КЕЙС ВАШЕЙ КОМАНДЫ' : 'БЮДЖЕТ: $100K'}
+                </span>
+                <span style="font-family:'Unbounded',sans-serif; font-size:12px; font-weight:800;">ДОСЬЕ →</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // --- Render Case Switcher Strip & Full Dossier ---
+    function renderDossier() {
+      const strip = document.getElementById("caseTabsStrip");
+      strip.innerHTML = window.CASES_DATA.map(c => `
+        <button class="case-tab-btn ${c.id === activeCaseId ? 'active' : ''}" onclick="selectCase('${c.id}', false)">
+          ${c.num} • ${c.shortName} ${c.id === pinnedCaseId ? '📌' : ''}
+        </button>
+      `).join("");
+
+      const c = getCase(activeCaseId);
+      const isPinned = c.id === pinnedCaseId;
+
+      const passportHtml = c.passport.map(p => `
+        <div class="passport-chip"><span>${p.label}:</span><strong>${p.val}</strong></div>
+      `).join("");
+
+      const statsHtml = c.heroStats.map(st => `
+        <div class="shock-tile">
+          <div class="shock-num">${st.num}</div>
+          <div class="shock-label">${st.label}</div>
+          <div class="shock-sub">${st.sub}</div>
+        </div>
+      `).join("");
+
+      const leaksHtml = c.financeLeaks.map(l => `
+        <div class="leak-item">
+          <div class="leak-top">
+            <strong>${l.title}</strong>
+            <span class="loss-pill">${l.loss}</span>
+          </div>
+          <div class="severity-track">
+            <div class="severity-fill" style="width:${l.severity}%;"></div>
+          </div>
+          <div class="leak-desc">${l.desc}</div>
+        </div>
+      `).join("");
+
+      const voicesHtml = c.voices.map(v => `
+        <div class="voice-bubble ${v.type}">
+          <div class="voice-meta">
+            <span class="voice-role-badge">${v.role}</span>
+            <span>${v.time}</span>
+          </div>
+          <div class="voice-quote">«${v.quote}»</div>
+          <div class="voice-author">— ${v.author}</div>
+        </div>
+      `).join("");
+
+      const procHtml = c.brokenProcess.map(p => `
+        <div class="proc-node ${p.isCrash ? 'crash' : ''}">
+          <span class="proc-step-badge">${p.isCrash ? '💥 ТОЧКА РАЗРЫВА' : 'ШАГ ' + p.step}</span>
+          <h5>${p.title}</h5>
+          <p>${p.desc}</p>
+        </div>
+      `).join("");
+
+      document.getElementById("dossierShell").innerHTML = `
+        <div class="dossier-banner" style="background:${c.color}; color:${c.textOnColor};">
+          <div class="banner-left">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; margin-bottom:8px; opacity:0.9;">
+              ${c.code} // ЛИМИТ НА СПАСЕНИЕ: $100K
+            </div>
+            <div class="banner-title-row">
+              <div class="banner-svg">${c.svgIcon}</div>
+              <h3 class="dossier-title">${c.title}</h3>
+            </div>
+            <p class="dossier-tagline">${c.tagline}</p>
+            <div class="passport-grid">${passportHtml}</div>
+          </div>
+          <div>
+            <button class="brutal-btn ${isPinned ? 'ink' : ''}" style="font-size:13px; padding:12px 18px;" onclick="pinCase('${c.id}')">
+              ${isPinned ? '✓ КЕЙС ЗАКРЕПЛЁН ЗА НАМИ' : '📌 ВЫБРАТЬ ЭТОТ КЕЙС'}
+            </button>
+          </div>
+        </div>
+
+        <div class="dossier-body">
+          <div class="shock-stats-grid">${statsHtml}</div>
+
+          <div class="investigation-cols">
+            <div class="panel-box">
+              <div class="panel-header">
+                <h4>💸 Финансовый рентген</h4>
+                <span class="role-hint-tag" style="background:#FFF4CC;">ПОЛЕ ЭКОНОМИСТОВ</span>
+              </div>
+              ${leaksHtml}
+            </div>
+
+            <div class="panel-box">
+              <div class="panel-header">
+                <h4>🧠 Перехват чатов и жалоб</h4>
+                <span class="role-hint-tag" style="background:#F3E8FF;">ПОЛЕ ПСИХОЛОГОВ</span>
+              </div>
+              ${voicesHtml}
+            </div>
+          </div>
+
+          <div class="process-block">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+              <h4 style="font-family:'Unbounded',sans-serif; font-size:16px;">⚙️ Как сломан процесс сейчас (AS-IS)</h4>
+              <span class="role-hint-tag" style="background:#FFFFFF;">ПОЛЕ АРХИТЕКТОРА</span>
+            </div>
+            <div class="process-steps-grid">${procHtml}</div>
+          </div>
+
+          <div class="hazard-trap">
+            <div class="hazard-stripe"></div>
+            <div class="hazard-content">
+              <span class="hazard-badge">⚠️ ЛОВУШКА КЕЙСА</span>
+              <p style="font-size:14.5px; font-weight:600; color:var(--ink);">${c.trap}</p>
+            </div>
+          </div>
+
+          <div style="margin-top:22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-top:16px; border-top:2px dashed rgba(13,13,17,0.18);">
+            <div style="font-size:14.5px; font-weight:700;">Диагноз ясен? Пора собрать IT-систему в пределах $100K!</div>
+            <a href="#market" class="brutal-btn lime" onclick="pinCase('${c.id}', true)">🛒 Собрать решение для «${c.shortName}» →</a>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectCase(id, shouldScroll) {
+      activeCaseId = id;
+      saveState();
+      renderCasesOverview();
+      renderDossier();
+      if (shouldScroll) {
+        document.getElementById("dossierSection").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function pinCase(id, silent = false) {
+      pinnedCaseId = id;
+      activeCaseId = id;
+      saveState();
+      renderCasesOverview();
+      renderDossier();
+      updateBudgetUI();
+      if (!silent) {
+        const c = getCase(id);
+        showToast(`📌 Кейс «${c.shortName}» закреплён за вашей командой!`, "var(--lime)", "var(--ink)");
+      }
+    }
+
+    // --- IT-Market & $100K Cart ---
+    function getSpent() {
+      return cartIds.reduce((sum, id) => {
+        const item = window.MARKET_DATA.find(m => m.id === id);
+        return sum + (item ? item.price : 0);
+      }, 0);
+    }
+
+    function setMarketFilter(cat) {
+      marketFilter = cat;
+      document.querySelectorAll(".filter-chip").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+      renderMarket();
+    }
+
+    function toggleLot(id) {
+      const idx = cartIds.indexOf(id);
+      const lot = window.MARKET_DATA.find(m => m.id === id);
+      if (!lot) return;
+
+      if (idx >= 0) {
+        cartIds.splice(idx, 1);
+      } else {
+        const spent = getSpent();
+        if (spent + lot.price > BUDGET_MAX) {
+          showToast(`🚫 Не хватает бюджета! Осталось $${BUDGET_MAX - spent}K, а лот стоит $${lot.price}K`);
+          return;
+        }
+        cartIds.push(id);
+      }
+      saveState();
+      renderMarket();
+      updateBudgetUI();
+    }
+
+    function clearCart() {
+      cartIds = [];
+      saveState();
+      renderMarket();
+      updateBudgetUI();
+      showToast("Корзина очищена — у вас снова $100K", "var(--ink)", "var(--lime)");
+    }
+
+    function renderMarket() {
+      const grid = document.getElementById("marketGrid");
+      const items = window.MARKET_DATA.filter(m => marketFilter === "all" || m.category === marketFilter);
+      grid.innerHTML = items.map(m => {
+        const inCart = cartIds.includes(m.id);
+        return `
+          <div class="lot-card ${inCart ? 'in-cart' : ''}">
+            <div>
+              <div class="lot-top">
+                <div class="lot-badges">
+                  <span class="lot-num">ЛОТ #${m.num}</span>
+                  <span class="lot-special-badge" style="background:${m.badgeColor}; color:${m.badgeColor === '#3B66FF' || m.badgeColor === '#FF3B5C' ? '#fff' : '#0D0D11'};">${m.badge}</span>
+                </div>
+                <span class="lot-price">$${m.price}K</span>
+              </div>
+              <h4>${m.name}</h4>
+              <p class="lot-desc">${m.humanDesc}</p>
+              <div class="lot-solves"><strong>Какую боль закрывает:</strong> ${m.solves}</div>
+            </div>
+            <button class="brutal-btn ${inCart ? 'ink' : 'lime'}" style="width:100%; padding:12px; font-size:13px;" onclick="toggleLot('${m.id}')">
+              ${inCart ? '✓ В НАШЕМ СТЕКЕ (УБРАТЬ)' : '+ ДОБАВИТЬ В СТЕК ($' + m.price + 'K)'}
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function updateBudgetUI() {
+      const spent = getSpent();
+      const left = BUDGET_MAX - spent;
+      const pinned = getCase(pinnedCaseId);
+
+      document.getElementById("hudPinnedCase").textContent = `КЕЙС КОМАНДЫ: ${pinned.num} • ${pinned.shortName.toUpperCase()}`;
+      document.getElementById("budgetSpentLabel").textContent = `Потрачено: $${spent}K`;
+      document.getElementById("budgetLeftLabel").textContent = `Остаток: $${left}K из $${BUDGET_MAX}K`;
+
+      const bar = document.getElementById("budgetBarInner");
+      bar.style.width = `${spent}%`;
+      bar.style.background = spent > 90 ? "var(--pink)" : (spent >= 70 ? "var(--amber)" : "var(--lime)");
+
+      document.getElementById("headerStackBtn").textContent = `⚡ Стек ($${spent}K)`;
+      document.getElementById("dockCaseName").textContent = `${pinned.num} • ${pinned.shortName}`;
+      document.getElementById("dockBudgetText").textContent = `Бюджет: $${spent}K / $100K`;
+      document.getElementById("dockStackBtn").textContent = `⚡ Наш стек (${cartIds.length})`;
+    }
+
+    // --- Team Stack Modal & Architecture Diagnostics ---
+    function openStackModal() {
+      const pinned = getCase(pinnedCaseId);
+      const items = cartIds.map(id => window.MARKET_DATA.find(m => m.id === id)).filter(Boolean);
+      const spent = getSpent();
+
+      let diagHtml = "";
+      if (items.length === 0) {
+        diagHtml = `<div style="padding:14px; background:var(--bg); border:2px dashed var(--ink); border-radius:12px; font-size:14px;">Корзина пока пуста. Выберите 3–5 инструментов в IT-Маркете, чтобы собрать систему!</div>`;
+      } else {
+        const hasClient = items.some(i => i.category === "client");
+        const hasOpsOrData = items.some(i => i.category === "ops" || i.category === "data");
+        const hasPeople = items.some(i => i.id === "change");
+        const hasSuperApp = items.some(i => i.id === "superapp");
+
+        const notes = [];
+        if (hasSuperApp) notes.push("⚠️ Вы купили <strong>Своё Супер-Приложение ($55K)</strong> — приготовьтесь жёстко обосновать экономистам на питче, как заставите людей его скачать!");
+        if (!hasOpsOrData) notes.push("💸 В стеке только внешние клиентские фичи, но нет ни учёта (ERP), ни аналитики/ИИ — проверьте, не останется ли внутри бизнеса ручной хаос!");
+        if (!hasClient) notes.push("📱 Вы навели порядок внутри компании, но не взяли ни одного инструмента для удобства самих клиентов.");
+        if (hasPeople) notes.push("🛡 Круто! Лот <strong>«Психология внедрения» ($15K)</strong> защищает вашу команду от саботажа и бунта сотрудников!");
+        else notes.push("🧠 Подумайте как психологи: не устроят ли уставшие сотрудники саботаж новой системы без обучения (#08 за $15K)?");
+
+        diagHtml = `
+          <div style="background:#FFF9DB; border:2px solid var(--ink); border-radius:14px; padding:14px 16px; margin-top:14px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; margin-bottom:6px;">🔍 АВТО-ПРОВЕРКА АРХИТЕКТУРЫ:</div>
+            <ul style="padding-left:18px; font-size:13.5px; display:grid; gap:6px;">
+              ${notes.map(n => `<li>${n}</li>`).join("")}
+            </ul>
+          </div>
+        `;
+      }
+
+      const listHtml = items.map(i => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:var(--bg); border:2px solid var(--ink); border-radius:10px; margin-bottom:8px;">
+          <div>
+            <strong style="font-size:14.5px;">#${i.num} ${i.name}</strong>
+            <div style="font-size:12px; color:var(--ink-muted);">${i.catLabel}</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <strong style="font-family:'Unbounded',sans-serif; font-size:15px;">$${i.price}K</strong>
+            <button class="brutal-btn" style="padding:4px 9px; font-size:11px;" onclick="toggleLot('${i.id}'); openStackModal();">✕</button>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("stackModalBody").innerHTML = `
+        <div style="padding:14px 16px; border-radius:14px; border:2px solid var(--ink); background:${pinned.color}; color:${pinned.textOnColor}; margin-bottom:16px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800;">СПАСАЕМ КОМПАНИЮ:</div>
+          <div style="font-family:'Unbounded',sans-serif; font-size:19px; font-weight:900;">${pinned.title}</div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; font-family:'Unbounded',sans-serif; font-size:15px; margin-bottom:10px;">
+          <span>Выбрано инструментов: ${items.length}</span>
+          <span>Итого: $${spent}K / $100K</span>
+        </div>
+
+        ${listHtml}
+        ${diagHtml}
+
+        ${items.length > 0 ? `
+          <button class="brutal-btn lime" style="width:100%; margin-top:16px; padding:13px; font-size:13px;" onclick="copyStackSummary()">
+            📋 Скопировать шпаргалку стека для питча
+          </button>
+        ` : ''}
+      `;
+      document.getElementById("stackModal").classList.add("open");
+    }
+
+    function closeStackModal() {
+      document.getElementById("stackModal").classList.remove("open");
+    }
+
+    function copyStackSummary() {
+      const pinned = getCase(pinnedCaseId);
+      const items = cartIds.map(id => window.MARKET_DATA.find(m => m.id === id)).filter(Boolean);
+      const spent = getSpent();
+      const text = [
+        `БИЗНЕС.РЕБУТ — Решение команды`,
+        `Кейс: ${pinned.title}`,
+        `Купленный IT-стек ($${spent}K из $100K):`,
+        ...items.map(i => `• #${i.num} ${i.name} ($${i.price}K)`),
+        `Резерв бюджета: $${BUDGET_MAX - spent}K`
+      ].join("\n");
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("✓ Шпаргалка скопирована в буфер обмена!", "var(--lime)", "var(--ink)");
+      }).catch(() => {});
+    }
+
+    // --- QR Code Modal ---
+    function openQRModal() {
+      const defaultUrl = window.location.href.startsWith("http")
+        ? window.location.href
+        : "https://maximgofman-cmd.github.io/bi-reboot/";
+      const input = document.getElementById("qrUrlInput");
+      input.value = defaultUrl;
+      updateQR(defaultUrl);
+      document.getElementById("qrModal").classList.add("open");
+    }
+    function closeQRModal() {
+      document.getElementById("qrModal").classList.remove("open");
+    }
+    function updateQR(url) {
+      const clean = (url || "").trim() || "https://maximgofman-cmd.github.io/bi-reboot/";
+      document.getElementById("qrSvgBox").innerHTML = window.renderQRCodeSVG(clean, 230);
+    }
+
+    // Init
+    renderCasesOverview();
+    renderDossier();
+    renderMarket();
+    updateBudgetUI();
+  </script>
+</body>
+</html>
