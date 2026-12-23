@@ -1792,3 +1792,181 @@ body {
   .crisis-modal-body { padding: 16px 15px; }
   .modal-card.root-modal-card { padding: 16px 13px; }
 }
+
+
+/* =========================================================
+   COMPACT 4-TAB APP NAVIGATION & 3 DOSSIER SUB-TABS (NO SCROLL WALLS)
+   ========================================================= */
+
+.app-tabs-wrap {
+  border-top: 2px solid rgba(13, 13, 17, 0.14);
+  background: rgba(244, 242, 236, 0.98);
+}
+
+.app-tabs-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 9px 20px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.app-tab-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 10px 13px;
+  border-radius: 11px;
+  border: 2.5px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Unbounded', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px var(--ink);
+  transition: transform 0.12s ease, background 0.14s ease, box-shadow 0.12s ease;
+  text-align: left;
+}
+.app-tab-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--ink);
+}
+.app-tab-btn.active {
+  background: var(--lime);
+  color: var(--ink);
+  box-shadow: 4px 4px 0px var(--ink);
+  transform: translate(-1px, -1px);
+}
+.app-tab-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1.5px solid var(--ink);
+  white-space: nowrap;
+}
+.app-tab-btn.active .app-tab-meta {
+  background: var(--ink);
+  color: var(--lime);
+}
+
+.app-view {
+  display: none;
+  padding-top: 20px;
+  animation: fadeAppTab 0.16s ease;
+}
+.app-view.active {
+  display: block;
+}
+
+@keyframes fadeAppTab {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Dossier 3 Sub-Tabs */
+.dossier-subtabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.dossier-subtab-btn {
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 2.5px solid var(--ink);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Unbounded', sans-serif;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-align: center;
+  transition: all 0.12s ease;
+}
+.dossier-subtab-btn.active {
+  background: var(--ink);
+  color: var(--lime);
+  box-shadow: 4px 4px 0px var(--ink);
+}
+.dossier-subtab-btn.my-role-tab:not(.active) {
+  background: #F5FFCC;
+}
+
+/* Compact Shock Bar inside Dossier */
+.compact-shock-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.compact-shock-chip {
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 10px 13px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.compact-shock-chip strong {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+}
+.compact-shock-chip span {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.step-nav-footer {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 2px dashed rgba(13, 13, 17, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 820px) {
+  .app-tabs-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 8px 12px;
+    gap: 7px;
+  }
+  .app-tab-btn {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+  .app-tab-meta {
+    font-size: 9.5px;
+    padding: 1px 5px;
+  }
+  .compact-shock-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .dossier-subtabs {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+  .dossier-subtab-btn {
+    padding: 9px 10px;
+    font-size: 11.5px;
+  }
+}
